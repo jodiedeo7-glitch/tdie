@@ -232,3 +232,39 @@ Owner Claude, Metricool only, brand 7142540. 28 new pins (4/day, 08:00/11:00/14:
 | 2026-11-28 17:00 | core-2026-11-28-1700-h28 | Faceless Digital Marketing for Beginners | Pinterest Board Description Ideas: Three Lines That Tell Readers What to Expect |
 
 CHECKPOINT: none outstanding. Next run (29 Nov) builds 29 Nov-5 Dec; check per-day counts first.
+
+## 2026-11-29 (Sun) Weekly Pinterest pin factory: no-packet fallback batch, 29 Nov-5 Dec (COMPLETE)
+Owner Claude (pinterest-owner.json verified), Metricool only, brand 7142540. Pre-check: 0 core Skool pins on 29 Nov, 30 Nov and 5 Dec (spot checks). 28 new pins, 4/day at 08:00/11:00/14:00/17:00 ET, pinLink https://www.skool.com/thedigitalincomeedit/about, isAiGenerated true. Images in pins-public (commit 6114285, all HTTP 200). All 28 createScheduledPost calls succeeded and echoed back pending with correct date, board, link and image; Metricool post ids 446167738-446168402. i28 was scheduled with title 'Faceless Business Voice for Beginners: ...' (minor wording change from the render payload). Pilot 01 doc not read this run (topics self-chosen, none repeat the last 21 days). Doc receipt in the shared log not written this run.
+
+| Slot | Pin id | Board | Title | Metricool id |
+|---|---|---|---|---|
+| 2026-11-29 08:00 | core-2026-11-29-0800-i01 | Beginner Online Business Ideas | Pinterest Pin Design for Beginners: Make One Idea Readable in One Second | 446167738 |
+| 2026-11-29 11:00 | core-2026-11-29-1100-i02 | Faceless Content Ideas | Pinterest Pin Descriptions for Beginners: Lead With the Phrase People Search | 446167746 |
+| 2026-11-29 14:00 | core-2026-11-29-1400-i03 | Passive Income Ideas for Beginners | Seasonal Pinterest Planning: Draft January Pins Before December Gets Busy | 446167763 |
+| 2026-11-29 17:00 | core-2026-11-29-1700-i04 | Faceless Digital Marketing for Beginners | Digital Product Mockups for Beginners: Show the Cover and Two Real Pages | 446167785 |
+| 2026-11-30 08:00 | core-2026-11-30-0800-i05 | Beginner Online Business Ideas | Welcome Emails for a Free Guide: Three Short Messages to Send in Week One | 446167811 |
+| 2026-11-30 11:00 | core-2026-11-30-1100-i06 | Faceless Content Ideas | Online Community Posts for Beginners: What to Share During Your First Week | 446167826 |
+| 2026-11-30 14:00 | core-2026-11-30-1400-i07 | Passive Income Ideas for Beginners | Business Name Ideas for Beginners: Four Checks Before You Buy a Domain | 446167840 |
+| 2026-11-30 17:00 | core-2026-11-30-1700-i08 | Faceless Digital Marketing for Beginners | Digital Product Outline: Turn One Reader Problem Into a Five Page Guide | 446167856 |
+| 2026-12-01 08:00 | core-2026-12-01-0800-i09 | Beginner Online Business Ideas | How to Write a Product FAQ for Beginners: Answer Buyer Questions Before They Ask | 446167872 |
+| 2026-12-01 11:00 | core-2026-12-01-1100-i10 | Faceless Content Ideas | Content Calendar for Beginners: A Three Day Weekly Posting Schedule to Keep | 446167885 |
+| 2026-12-01 14:00 | core-2026-12-01-1400-i11 | Passive Income Ideas for Beginners | AI Image Prompts for Beginners: Describe Subject, Setting, Light and Style | 446167901 |
+| 2026-12-01 17:00 | core-2026-12-01-1700-i12 | Faceless Digital Marketing for Beginners | Blog Post Introductions for Beginners: Three Sentences That Keep People Reading | 446167912 |
+| 2026-12-02 08:00 | core-2026-12-02-0800-i13 | Beginner Online Business Ideas | Affiliate Link Placement for Beginners: Where to Put Links Honestly in a Post | 446167922 |
+| 2026-12-02 11:00 | core-2026-12-02-1100-i14 | Faceless Content Ideas | Pinterest Board Ideas for a New Business: Five Boards to Create First | 446167934 |
+| 2026-12-02 14:00 | core-2026-12-02-1400-i15 | Passive Income Ideas for Beginners | Time Blocking for a Side Business: Three Thirty Minute Blocks You Can Repeat | 446168217 |
+| 2026-12-02 17:00 | core-2026-12-02-1700-i16 | Faceless Digital Marketing for Beginners | Business Email Setup for Beginners: Sender Name, Reply Address and Signature | 446168225 |
+| 2026-12-03 08:00 | core-2026-12-03-0800-i17 | Beginner Online Business Ideas | Lead Magnet Ideas for Beginners: Pick a Free Guide Format Readers Will Finish | 446168238 |
+| 2026-12-03 11:00 | core-2026-12-03-1100-i18 | Faceless Content Ideas | Build Trust Without Reviews: Show Your Process and Answer Real Questions | 446168252 |
+| 2026-12-03 14:00 | core-2026-12-03-1400-i19 | Passive Income Ideas for Beginners | Photo Style Guide for Beginners: Choose Light, Color and Props for Your Brand | 446168274 |
+| 2026-12-03 17:00 | core-2026-12-03-1700-i20 | Faceless Digital Marketing for Beginners | Pinterest Trends for Beginners: Spot Seasonal Search Phrases Early | 446168288 |
+| 2026-12-04 08:00 | core-2026-12-04-0800-i21 | Beginner Online Business Ideas | Content Batching Day Plan: Order Your Tasks So Every Step Has a Place | 446168301 |
+| 2026-12-04 11:00 | core-2026-12-04-1100-i22 | Faceless Content Ideas | Digital Product Delivery for Beginners: Test the Download Link Before Buyers Do | 446168318 |
+| 2026-12-04 14:00 | core-2026-12-04-1400-i23 | Passive Income Ideas for Beginners | Beginner SEO: Choose One Main Keyword for Every Page You Publish | 446168334 |
+| 2026-12-04 17:00 | core-2026-12-04-1700-i24 | Faceless Digital Marketing for Beginners | Weekly Reflection Prompts for Business Beginners: Three Questions to Answer | 446168347 |
+| 2026-12-05 08:00 | core-2026-12-05-0800-i25 | Beginner Online Business Ideas | Newsletter Basics for Beginners: What to Include in Your Welcome Email | 446168360 |
+| 2026-12-05 11:00 | core-2026-12-05-1100-i26 | Faceless Content Ideas | Simple Funnel Map for Beginners: Follow the Path From Pin to Email Signup | 446168371 |
+| 2026-12-05 14:00 | core-2026-12-05-1400-i27 | Passive Income Ideas for Beginners | Year-End Business Review for Beginners: Five Questions Before You Plan January | 446168385 |
+| 2026-12-05 17:00 | core-2026-12-05-1700-i28 | Faceless Digital Marketing for Beginners | Faceless Brand Voice for Beginners: Write Three Rules for How You Sound | 446168402 |
+
+CHECKPOINT: none outstanding. Next run (6 Dec) builds 6-12 Dec; check per-day counts first.
