@@ -19,8 +19,7 @@ export const BUYER_PAGES = [
 // Affiliate links that appear in the product (canon.json, affiliate rows). Disclosure ships with them.
 export const AFF = {
  higgsfield: 'https://higgsfield.ai?fpr=jodie-30b092',
- weekendEcosystem: 'https://www.thedigitalincomeedit.com/shop/weekend-ecosystem',
- brandCloset: 'https://www.skool.com/the-brand-closet/about?ref=97643519c9b448d0a683ab33b6cc68ce'
+ weekendEcosystem: 'https://www.thedigitalincomeedit.com/shop/weekend-ecosystem'
 };
 
 // Dated change notes shown on Start Here. Newest first.

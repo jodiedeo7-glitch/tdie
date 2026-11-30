@@ -1,15 +1,13 @@
 ---
 // Lifestyle section extras (Jodie, 24 Sep 2026): the Pink Finds email signup
 // plus two cards. Card 1 = TDIE (build and monetize your own AI influencer).
-// Card 2 = The Brand Closet™ (affiliate, rel=sponsored + disclosure as a set,
-// Standing Rule 18). Signup posts to MailerLite form 199525394616943647,
+// (The Brand Closet card removed 30 Nov 2026, Jodie: no more Brand Closet.) Signup posts to MailerLite form 199525394616943647,
 // group "Lifestyle Pink Finds" (PinkFindsSignup, 25 Sep 2026 campaign).
 // Final polish pass: TDIE's own offer is the louder card (ink), the
 // affiliate card sits quieter beside it, per the site's affiliate rule.
 import "../styles/edit.css";
 import PinkFindsSignup from "./PinkFindsSignup.astro";
 import { membership as M } from "../data/facts.js";
-const BC = "https://www.skool.com/the-brand-closet/about?ref=97643519c9b448d0a683ab33b6cc68ce";
 ---
 <section class="lx" aria-label="Pink Finds email and building your own AI model">
   <PinkFindsSignup variant="box" />
@@ -22,12 +20,6 @@ const BC = "https://www.skool.com/the-brand-closet/about?ref=97643519c9b448d0a68
       <span class="lx-d">The girl in these photos isn't real. The shop is. Inside The Digital Income Edit™ you build your own AI twin, give her a look that stays consistent, and turn her into a business that earns while you sleep in.</span>
       <span class="lx-btn">Start with Membership Standard · {M.standard.perMonth} <span aria-hidden="true">→</span></span>
     </a>
-    <a class="lx-card lx-aff" href={BC} rel="sponsored nofollow noopener" target="_blank">
-      <span class="lx-k">Already have a twin?</span>
-      <span class="lx-t">Dress her in what's trending</span>
-      <span class="lx-d">The Brand Closet™ hands you trending Amazon looks, done-for-you Pinterest pins and 600+ fashion prompts ready to copy and paste for your AI twin. Copy, paste, post. Paid.</span>
-      <span class="lx-btn">Join The Brand Closet™ free<span class="lx-sr"> (opens in a new tab)</span></span>
-    </a>
   </div>
 </section>
 
@@ -36,7 +28,7 @@ const BC = "https://www.skool.com/the-brand-closet/about?ref=97643519c9b448d0a68
   .lx .lx-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
   .lx .lx-eyebrow{display:flex;align-items:center;gap:12px;margin:clamp(56px,7vw,88px) 0 18px}
   .lx .lx-eyebrow::before{content:"";flex:0 0 28px;height:1px;background:var(--e-gold)}
-  .lx .lx-cards{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(16px,2vw,24px);align-items:stretch}
+  .lx .lx-cards{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(16px,2vw,24px);align-items:stretch}
   .lx .lx-card{display:flex;flex-direction:column;gap:12px;padding:clamp(26px,3.4vw,44px);border-radius:4px;text-decoration:none}
   .lx .lx-k{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
   .lx .lx-t{font-family:var(--e-serif);font-weight:600;letter-spacing:-.02em;line-height:1.1}
