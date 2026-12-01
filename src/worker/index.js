@@ -4,7 +4,6 @@ import { handle as complete } from "./api/complete.js";
 import { handle as dashboardStats } from "./api/dashboard-stats.js";
 import { handle as moduleContent } from "./api/module.js";
 import { handle as quizResult } from "./api/quiz-result.js";
-import { handle as sneakPeek } from "./api/sneak-peek.js";
 import { handle as verify } from "./api/verify.js";
 import { handle as waitlist } from "./api/waitlist.js";
 import { handle as wysWaitlist } from "./api/wys-waitlist.js";
@@ -20,7 +19,6 @@ const API = {
   "/api/dashboard-stats": dashboardStats,
   "/api/module": moduleContent,
   "/api/quiz-result": quizResult,
-  "/api/sneak-peek": sneakPeek,
   "/api/verify": verify,
   "/api/waitlist": waitlist,
   "/api/wys-waitlist": wysWaitlist,

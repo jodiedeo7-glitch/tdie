@@ -34,7 +34,6 @@ export const ARTICLE_DATES = {
   "email-marketing-for-beginners": "2026-06-30",
   "blogging-guide": "2026-07-04",
   "turn-skool-content-into-a-blog": "2026-09-02",
-  "stuck-four-steps-earlier": "2026-08-18",
   "boring-first-passive-stream": "2026-09-16",
   "logo-off-test": "2026-09-16",
   "content-from-questions": "2026-09-17",

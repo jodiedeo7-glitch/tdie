@@ -124,7 +124,7 @@ Cut from the old list: every capitalized label, faith-sounding lines, "finger" h
 |---|---|---|---|
 | Monday | AI Influencer Starter Twin | $97 | https://links.thedigitalincomeedit.com/shop/fdfdf1a4-ce57-4bdb-8a41-df57e5d13c2f |
 | Tuesday | The Weekend Build Challenge | free | https://www.thedigitalincomeedit.com/resources/weekend-build-challenge |
-| Wednesday | Pretty & Paid PLR Vault™ | $11/month | https://links.thedigitalincomeedit.com/shop/e7555c8f-7348-4ab4-99ce-0569d6dd0839 |
+| Wednesday | The Digital Income Edit™ membership, Premium | $35/month · $297/year, 7-day free trial | https://www.skool.com/thedigitalincomeedit/about |
 | Thursday | The Weekend Ecosystem™ | $97 one-time | https://www.thedigitalincomeedit.com/weekend-ecosystem/preview (sales page https://www.thedigitalincomeedit.com/shop/weekend-ecosystem only when the post names the price) |
 | Friday | The Operating Prompts™ | $19 | https://links.thedigitalincomeedit.com/shop/607fd173-9065-49f3-9a69-7b18ac2b5876 |
 | Saturday | The Digital Income Edit™ membership, Standard | $9/month · $99/year, 7-day free trial (Premium quoted alongside as $35/month · $297/year) | https://www.skool.com/thedigitalincomeedit/plans |
@@ -158,7 +158,7 @@ The first line is the entire job. Write the post, then write the first line last
 - No manufactured scarcity ("limited spots," "joined this week"), no fabricated proof, no invented testimonials, no promises about how fast anything happens. A real deadline (the Kit, the Premium price change) is fine.
 - Prices exact, never "from $". Full trademarked names on first reference. Links exactly as `canon.json` prints them.
 - **Tier prices are $9/month · $99/year Standard and $35/month · $297/year Premium.** Closed item, not reopened.
-- Near Pretty & Paid PLR Vault™, never: upgrade, downgrade, tier, level, step up, next step, plan. Never "the Vault" or "PLR Vault" as a first reference.
+- Pretty & Paid PLR Vault™ is gone (Jodie, 1 Dec 2026): never mention, promote, link, list or post it anywhere.
 - Never "VIP," "Free Community," "free tier."
 - **No faith content of any kind.** No God, prayer, blessing, church, scripture, "you were meant to see this." Permanent founder decision.
 - Income and earnings claims are PERMITTED (Decision 131, 29 October 2026: income and earnings claims are allowed on every surface.) Real numbers the founder has supplied only. Never invented.

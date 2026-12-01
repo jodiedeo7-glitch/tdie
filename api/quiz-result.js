@@ -19,14 +19,12 @@ const KEY = process.env.MAILERLITE_API_KEY;
 const GROUPS = {
   S: "Quiz — Membership Standard",
   P: "Quiz — Membership Premium",
-  V: "Quiz — Pretty & Paid PLR Vault",
   W: "Quiz — The Weekend Ecosystem",
   K: "Quiz — Earn With Skool",
 };
 const DOOR_NAMES = {
   S: "Membership Standard",
   P: "Membership Premium",
-  V: "Pretty & Paid PLR Vault™",
   W: "The Weekend Ecosystem™",
   K: "Earn With Skool (SCC)",
 };

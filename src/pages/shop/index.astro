@@ -99,9 +99,8 @@ const index = [
   { id: "storefront", n: "04", t: "The While-You-Sleep Storefront™" },
   { id: "guides", n: "05", t: "Guides" },
   { id: "ai-creator", n: "06", t: "AI & creator" },
-  { id: "plr-vault", n: "07", t: "Pretty & Paid PLR Vault™" },
-  { id: "done-for-you", n: "08", t: "Done for you" },
-  { id: "recommended", n: "09", t: "Recommended" },
+  { id: "done-for-you", n: "07", t: "Done for you" },
+  { id: "recommended", n: "08", t: "Recommended" },
 ];
 
 // Owned products only, in page order. Affiliates are not listed as ours.
@@ -113,7 +112,6 @@ const owned = [
   { name: we.name, url: we.url },
   { name: "The While-You-Sleep Storefront™", url: WYS_CTA.href },
   ...vault, ...guides, ...suite, ...creator,
-  { name: "Pretty & Paid PLR Vault™", url: "/shop/pretty-and-paid-plr-vault" },
   ...dfy,
 ];
 const schema = [{
@@ -223,24 +221,7 @@ const schema = [{
  </div>
 </section>
 
-<section class="sec" id="plr-vault">
- <div class="wrap">
-  <div class="p42 dash sh-plr" style="position:relative">
-   <span class="stk" style="left:-44px;top:-44px">20 new<b class="big">monthly</b></span>
-   <div class="tx">
-    <p class="kick">07 · Pretty &amp; Paid PLR Vault™</p>
-    <h2>Stock your shop.</h2>
-    <span class="scr">Skip starting from scratch.</span>
-    <p>A stocked library of done-for-you digital products with a full PLR license, so you can put your own name on them and sell. Twenty new products arrive every month: planners, journals, guides, printables, Pinterest and carousel templates, Reel packs. What you download stays yours.</p>
-    <p class="sh-small">Its own subscription on Beacons. Not part of either membership, and not the same thing as The Value Vault.</p>
-    <p class="sh-price"><b class="glit">$11</b> per month · Beacons</p>
-    <a class="btn" href="/shop/pretty-and-paid-plr-vault">Open the PLR library <span class="ar">→</span></a>
-   </div>
-  </div>
- </div>
-</section>
-
-<div class="band"><svg class="spk" style="left:20%"><use href="#sp"/></svg><h2>08 · Done for you</h2><svg class="spk sm" style="right:20%"><use href="#sp"/></svg></div>
+<div class="band"><svg class="spk" style="left:20%"><use href="#sp"/></svg><h2>07 · Done for you</h2><svg class="spk sm" style="right:20%"><use href="#sp"/></svg></div>
 <section class="sec wash" id="done-for-you">
  <div class="wrap">
   <h2 class="h2">Handed back <span class="scr">finished.</span></h2>
@@ -251,7 +232,7 @@ const schema = [{
 
 <section class="sec" id="recommended">
  <div class="wrap">
-  <p class="kick">09 · Recommended, not mine</p>
+  <p class="kick">08 · Recommended, not mine</p>
   <h2 class="h2">Things Jodie <span class="scr">recommends.</span></h2>
   <div class="faq sh-rows">{recommended.map((r, i) => <a class="qa hm-link sh-row" href={r.url} rel="sponsored nofollow noopener" target="_blank"><span class="n">{String(i+1).padStart(2,'0')}</span><div><h3>{r.name}</h3><p>{r.copy}</p></div><span class="sh-p"><b class="glit">{r.price}</b><small>{r.terms}</small></span></a>)}</div>
   <p class="mb-note"><b>These are affiliate links.</b> Other people built these products, and I earn a commission if you buy through my link, at no extra cost to you.</p>

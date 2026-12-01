@@ -5,7 +5,7 @@ The quiz page shows every result on screen and keeps it there — no result is e
 ## Setup — about 20 minutes, once
 
 1. **Create the five groups by hand** in MailerLite (Subscribers → Groups), named exactly:
-   `Quiz — Membership Standard` · `Quiz — Membership Premium` · `Quiz — Pretty & Paid PLR Vault` · `Quiz — The Weekend Ecosystem` · `Quiz — Earn With Skool`
+   `Quiz — Membership Standard` · `Quiz — Membership Premium` · `Quiz — The Weekend Ecosystem` · `Quiz — Earn With Skool`
 2. **Create the eight text fields by hand** (Subscribers → Fields), named exactly:
    `quiz_door`, `quiz_stage`, `quiz_goal`, `quiz_stuck`, `quiz_fear`, `quiz_reframe`, `quiz_first_move`, `quiz_time`
    The function looks both up by name. (It can also create missing ones, but only once the form is live — too late for building the automations below.)
@@ -89,43 +89,7 @@ www.thedigitalincomeedit.com
 
 ---
 
-## Email 3 — Pretty & Paid PLR Vault™
-
-**Subject:** Your door: Pretty & Paid PLR Vault™
-**Preview text:** Your shelf is the bottleneck. Here's how to fill it this week.
-
-Hi {$name|default:'there'},
-
-Here's what you told me, and what I'd do about it.
-
-**Where you are:** {$quiz_stage}
-**What has to be true:** {$quiz_goal}
-**Where it stops moving:** {$quiz_stuck}
-**What's underneath it:** {$quiz_fear}
-
-{$quiz_reframe}
-
-Your door is **Pretty & Paid PLR Vault™**. Your shop isn't struggling because you can't sell; it's struggling because the shelf is empty and every new product starts on a blank page. The Vault gives you finished planners, journals, guides, eBooks, printables and coloring sets — Canva-editable, with a full PLR license — plus faceless Reel packs, Pinterest and carousel templates, and training for Etsy, Stan Store, Beacons and Canva rebranding. PLR Glow Studio writes your mockup prompts, SEO titles, descriptions and tags. Twenty new products arrive every month.
-
-**Your first three moves**
-1. Pick the three products that fit your niche — not ten.
-2. Rebrand them in Canva: your colors, your fonts, your name.
-3. Let PLR Glow Studio write the titles, descriptions and tags, then list all three.
-
-You told me you have {$quiz_time}. Three products is a realistic first week at that pace.
-
-Pretty & Paid PLR Vault™ is its own subscription at $11 a month. What you download stays yours, and your license survives if you ever cancel.
-
-[Open Pretty & Paid PLR Vault™ →](https://www.thedigitalincomeedit.com/shop/pretty-and-paid-plr-vault)
-
-Warmly,
-Jodie
-The Digital Income Edit™
-www.thedigitalincomeedit.com
-
----
-
-## Email 4 — The Weekend Ecosystem™
+## Email 3 — The Weekend Ecosystem™
 
 **Subject:** Your door: The Weekend Ecosystem™
 **Preview text:** You already wrote the blog posts. They're just behind a login.
@@ -161,7 +125,7 @@ www.thedigitalincomeedit.com
 
 ---
 
-## Email 5 — Earn With Skool (SCC)
+## Email 4 — Earn With Skool (SCC)
 
 **Subject:** Your door: your own Skool community
 **Preview text:** You're already doing the job. You just haven't opened the room.

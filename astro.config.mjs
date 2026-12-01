@@ -25,6 +25,9 @@ export default defineConfig({
     filter: (page) => {const p = new URL(page).pathname; return !p.startsWith('/weekend-ecosystem') && !p.includes('/while-you-sleep-storefront/studio-') && !p.includes('/while-you-sleep-storefront/jodie-inbox-') && !p.startsWith('/shop/the-faceless-team');},
   })],
   redirects: {
-    '/shop/plr-vault': '/shop/pretty-and-paid-plr-vault',
+    '/shop/plr-vault': '/shop',
+    '/shop/pretty-and-paid-plr-vault': '/shop',
+    '/go/pretty-and-paid-plr-vault': '/shop',
+    '/learn/stuck-four-steps-earlier': '/learn/digital-products-guide',
   },
 });

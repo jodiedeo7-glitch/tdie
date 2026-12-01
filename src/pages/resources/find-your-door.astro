@@ -13,10 +13,8 @@ import wysStyled from "../../lifestyle/barbie-pink-grown-up-styled.jpg";
 // Every name, price and URL below is copied from a live page:
 //   Membership  → src/pages/membership.astro (Standard $9, Premium $35, 7-day trial)
 //   WE          → src/pages/shop/weekend-ecosystem.astro (sales page owns its CTA + sale state)
-//   Vault       → src/pages/shop/pretty-and-paid-plr-vault.astro ($11/month, own subscription)
 //   Earn With Skool (SCC) → src/pages/go/earn-with-skool-scc.astro (affiliate, $97)
 // Standing Rule 18: the affiliate door ships link + rel="sponsored" + disclosure together.
-// Comparison-frame rule: Pretty & Paid PLR Vault™ is never paired with a membership door.
 // Results show on screen for everyone, and stay there, nothing is emailed.
 // 24 Sep 2026: quiz-specific Skool UTM, WE payment plan, free/secondary step (alt) on S, W and K results. S also offers The First Product Cheat Sheet.
 // The form under the result subscribes to the weekly list, tagged with the door
@@ -25,16 +23,14 @@ import wysStyled from "../../lifestyle/barbie-pink-grown-up-styled.jpg";
 
 const SKOOL = "https://www.skool.com/thedigitalincomeedit/about?utm_source=site&utm_medium=quiz&utm_campaign=find-your-door";
 const WE = "/shop/weekend-ecosystem";
-const VAULT = "/shop/pretty-and-paid-plr-vault";
 const SCC = "/go/earn-with-skool-scc";
 const WYS = "/shop/while-you-sleep-storefront";
 
 const stalls = [
   { n: "01", t: "No map", p: "You know a hundred things about online business and can't say which one comes first. That isn't a knowledge problem. It's a sequence problem.", d: "Membership Standard", k: "S" },
   { n: "02", t: "More content help", p: "You want extra training, unlocked guides or help preparing the content you publish each month.", d: "Membership Premium", k: "P" },
-  { n: "03", t: "Products to customize", p: "You want finished digital products to make your own, with shop training included if you need it.", d: "Pretty & Paid PLR Vault™", k: "V" },
-  { n: "04", t: "A home for your material", p: "You already have reusable lessons, guides, recordings or posts and want a website of your own around them.", d: "The Weekend Ecosystem™", k: "W" },
-  { n: "05", t: "No room of your own", p: "You're the one answering questions in other people's groups. You've just never opened your own.", d: "Earn With Skool (SCC)", k: "K" },
+  { n: "03", t: "A home for your material", p: "You already have reusable lessons, guides, recordings or posts and want a website of your own around them.", d: "The Weekend Ecosystem™", k: "W" },
+  { n: "04", t: "No room of your own", p: "You're the one answering questions in other people's groups. You've just never opened your own.", d: "Earn With Skool (SCC)", k: "K" },
 ];
 
 const stats = [
@@ -211,22 +207,6 @@ const stats = [
     </article>
 
     <article class="fd-tile fd-tile-img">
-      <img src="/images/vault/ai-influencer-prompts.jpg" alt="AI influencer image pack from Pretty & Paid PLR Vault™" loading="lazy" />
-      <div>
-        <span class="fd-door-k">Its own subscription · on Beacons · separate from the membership</span>
-        <h3>Pretty &amp; Paid PLR Vault™</h3>
-        <p class="fd-tp"><b>$11</b>/month · what you download stays yours</p>
-        <p class="fd-tl">Stop designing from a blank page. Rebrand finished products and sell them as yours.</p>
-        <ul class="fd-chips">
-          <li>Planners &amp; journals</li><li>Guides &amp; eBooks</li><li>Printables</li><li>Faceless Reel packs</li><li>AI influencer image packs</li><li>Pinterest &amp; carousel templates</li><li>PLR Glow Studio</li>
-        </ul>
-        <p class="fd-tn">Canva-editable, full PLR license, 20 new products every month. Your license survives if you cancel.</p>
-        <dl class="fd-fit"><dt>Yes if</dt><dd>the empty shelf is your bottleneck.</dd><dt>Skip if</dt><dd>you only sell things you designed yourself.</dd></dl>
-        <a class="btn" href={VAULT}>Open Pretty &amp; Paid PLR Vault™ <span class="ar">→</span></a>
-      </div>
-    </article>
-
-    <article class="fd-tile fd-tile-img">
       <Image src={wysStyled} alt="Barbie Pink, Grown Up: one of the looks the While-You-Sleep system built" widths={[320, 480]} sizes="240px" loading="lazy" />
       <div>
         <span class="fd-door-k"><WysWhen wait="New · standalone product · member presale opens Tuesday" presale="New · standalone product · member presale open" launch="New · standalone product · open now"/></span>
@@ -282,10 +262,6 @@ const stats = [
            why: "You want more training, prepared content or unlocked guides. Premium includes the foundations too, so you can choose it as a beginner. Your offer details, visuals and publishing still need your input.",
            moves: ["Choose the training or unlocked guide that matches your current need", "Review the current DFY Content Calendar and identify the promotional details to adapt", "When your offer is ready, adapt those slots, generate the visuals and publish"],
            cta: "Start Premium, 7 days free", href: SKOOL, aff: false },
-      V: { name: "Pretty & Paid PLR Vault™", price: "$11 per month · its own subscription",
-           why: "You want finished digital products to customize and sell. The PLR Vault is its own subscription, with shop training included. You do not need an existing shop or a membership first.",
-           moves: ["Pick the three products that fit your niche, not ten", "Rebrand them in Canva: your colors, your fonts, your name", "Let PLR Glow Studio write the titles, descriptions and tags, then list all three"],
-           cta: "Open Pretty & Paid PLR Vault™", href: "/shop/pretty-and-paid-plr-vault", aff: false },
       W: { name: "The Weekend Ecosystem™", price: "$97 one-time, or 3 payments of $33.33 · every future update included",
            why: "You have reusable material and want to build an owned website around it. The course helps you turn that material into your site and blog. A paid product and technical experience are not prerequisites. Skip it if you need someone to create your starting content.",
            moves: ["List the lessons, guides, recordings, newsletters or posts you want to reuse", "Explore the free preview and check the build against your website needs", "Follow the course, review what is built and connect the site and email capture"],
@@ -312,8 +288,7 @@ const stats = [
         A.cta = "Get the Storefront"; A.href = "/shop/while-you-sleep-storefront";
       }
     })();
-    // Vault is never paired with a membership door (comparison-frame rule).
-    var NO_PAIR = { V: ["S","P"], S: ["V"], P: ["V"] };
+    var NO_PAIR = {};
 
     var FEARS = {
       expert: "Nobody in a niche asks for credentials. They ask whether you're one step ahead of them. Be useful in public, specifically, for long enough. Authority is just what people call that afterwards.",
@@ -470,7 +445,7 @@ const stats = [
     function finish(){
       var score = {S:0,P:0,V:0,W:0,K:0,A:0};
       ans.forEach(function(sel, qi){ (sel || []).forEach(function(n){
-        var w = QS[qi].o[n][2]; for (var d in w) score[d] += w[d];
+        var w = QS[qi].o[n][2]; for (var d in w) score[d === "V" ? "S" : d] += w[d];
       }); });
       // Prerequisites apply before preferences and tie-breakers. Missing or
       // uncertain material/site intent never becomes course eligibility.
@@ -482,7 +457,7 @@ const stats = [
       var haveIndex = QS.findIndex(function(q){ return q.k === "have"; });
       var hasAmazon = (ans[haveIndex] || []).some(function(n){ return QS[haveIndex].o[n][2].A === 5; });
       var amazonNeed = hasAmazon && (pick("goal")[2].A === 4 || pick("stuck")[2].A === 4);
-      var order = ["S","P","W","V","K","A"].filter(function(d){
+      var order = ["S","P","W","K","A"].filter(function(d){
         return (d !== "W" || courseFits) && (d !== "V" || plrNeed) && (d !== "K" || communityNeed) && (d !== "A" || amazonNeed);
       });
       var top = Math.max.apply(null, order.map(function(d){ return score[d]; }));
@@ -526,7 +501,7 @@ const stats = [
         alt.hidden = false;
       } else { alt.hidden = true; }
       $("fd-send-h").textContent = "Weekly emails, pointed at " + D.name;
-      $("fd-trial").hidden = (door === "S" || door === "P" || door === "V");
+      $("fd-trial").hidden = (door === "S" || door === "P");
 
       window.__fdResult = { door: door, stage: stage, goal: goal, stuck: stuck, fear: fearOpt[1],
         reframe: reframe, first_move: D.moves[0], time: timeOpt[1] };

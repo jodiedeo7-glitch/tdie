@@ -58,7 +58,6 @@ Rate classes: **A = weekly or more.** **B = every two weeks or more.** **C = eve
 | Item | Price | Where it lives | Rate | Channels |
 |---|---|---|---|---|
 | The Operating Prompts™ | $19 | Beacons | A | SK TH FB PIN IG |
-| Pretty & Paid PLR Vault™ | $11/month | Beacons | A | SK TH FB PIN IG |
 | Build Your First Freebie in One Afternoon | $7 | Beacons | B | SK TH FB PIN |
 | My Exact $0-to-First-Sale Path | $7 | Beacons | B | SK TH FB PIN |
 | How I Batch & Schedule a Month of Pinterest in One 3-Hour Block | $9 | Beacons | B | SK TH FB PIN |
@@ -140,15 +139,15 @@ The Conversion Architect ($47), Claude Studio Kit ($57), The Faceless Launch For
 | | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |---|---|---|---|---|---|---|---|
 | **W1 3 PM** | Blueprint | Challenge | Find Your Door | Cheat Sheet | Launch Checklist | Offer Audit | Shopify Starter Kit |
-| **W1 7 PM** | Weekend Ecosystem™ | Membership Premium | Offer Edit | Operating Prompts™ | PLR Vault | Storefront | First Freebie $7 |
+| **W1 7 PM** | Weekend Ecosystem™ | Membership Premium | Offer Edit | Operating Prompts™ | Membership Standard | Storefront | First Freebie $7 |
 | **W2 3 PM** | Starter Map | One & Done free | Challenge | Blueprint | Find Your Door | Offer Audit | Cheat Sheet |
 | **W2 7 PM** | Funnel Edit | Scaling & Systems | DFY roundup (eleven services) | Membership Premium | Weekend Ecosystem™ | AI Influencer line (Starter Twin lead) | $0-to-First-Sale Path |
 | **W3 3 PM** | Launch Checklist | Shopify Starter Kit | Challenge | Find Your Door | Starter Map | Offer Audit | One & Done free |
-| **W3 7 PM** | Operating Prompts™ | Earn With Skool + Skool referral | Batch a Month of Pinterest $9 | Membership Premium | PLR Vault | Storefront | The Brand Closet™ |
+| **W3 7 PM** | Operating Prompts™ | Earn With Skool + Skool referral | Batch a Month of Pinterest $9 | Membership Premium | Membership Standard | Storefront | The Brand Closet™ |
 | **W4 3 PM** | Blueprint | Cheat Sheet | Challenge | Launch Checklist | Find Your Door | Offer Audit | Shopify Starter Kit |
 | **W4 7 PM** | First 30 Days $17 | Vault shelf: 550+ prompts $2 and Canva Template Swap $4 | DFY spotlight (one service, rotating) | Weekend Ecosystem™ | AIM | Membership Premium | Vault shelf: UGC Contacts $15, Zero Income Claim Guide $37, Bonus Bundle $27 |
 
-**Coverage in four weeks on Skool alone:** 9 free doors, Weekend Ecosystem™ ×3, Membership Premium ×4, Storefront ×2, Operating Prompts™ ×2, PLR Vault ×2, Offer Edit, Funnel Edit, Scaling & Systems, the AI Influencer line, the DFY roundup and one spotlight, six Value Vault guides, three affiliates. Everything else in Section 3 reaches Skool through the monthly cycle repeating with the next set of rotating items (the DFY spotlight cycles through all thirteen services; the two Vault shelf posts alternate their guides; the affiliate slots alternate Upside, Shopify, Leni Loves, Higgsfield, Amazon storefront). **Every item is therefore on Skool at least once in every 12 weeks, and the paid core at least once every 4.**
+**Coverage in four weeks on Skool alone:** 9 free doors, Weekend Ecosystem™ ×3, Membership Premium ×4, Storefront ×2, Operating Prompts™ ×2, Membership Standard ×2, Offer Edit, Funnel Edit, Scaling & Systems, the AI Influencer line, the DFY roundup and one spotlight, six Value Vault guides, three affiliates. Everything else in Section 3 reaches Skool through the monthly cycle repeating with the next set of rotating items (the DFY spotlight cycles through all thirteen services; the two Vault shelf posts alternate their guides; the affiliate slots alternate Upside, Shopify, Leni Loves, Higgsfield, Amazon storefront). **Every item is therefore on Skool at least once in every 12 weeks, and the paid core at least once every 4.**
 
 **Membership mentions** in this feed are Membership Premium only. When a member is on Standard, the Premium post points to the Monthly DFY Content Calendar, The Ads Edit™ and The Premium Vault, one angle per post.
 
@@ -163,7 +162,7 @@ Governing file for voice and mechanics: `claude/TDIE_THREADS_SYSTEM.md` and `cla
 | 7:00 AM OPEN | Identity or origin line. May name a free door. |
 | 9:00 AM ASK | Open question. May invite people to take a free door. |
 | 11:00 AM TEACH | Teaching thread. Article reply allowed. May close on a free door. |
-| 1:00 PM OFFER | The day's lead offer from the table in Threads Section 2 (Mon Starter Twin, Tue Weekend Build Challenge, Wed PLR Vault, Thu Weekend Ecosystem™, Fri Operating Prompts™, Sat Membership Standard, Sun Find Your Door). Link in the first reply. |
+| 1:00 PM OFFER | The day's lead offer from the table in Threads Section 2 (Mon Starter Twin, Tue Weekend Build Challenge, Wed Membership Premium, Thu Weekend Ecosystem™, Fri Operating Prompts™, Sat Membership Standard, Sun Find Your Door). Link in the first reply. |
 | 3:00 PM PROOF or TAKE | **DFY spotlight.** One service a day in order through all thirteen, then repeat. Real numbers only. |
 | 5:00 PM UPDATE | **Value Vault and rolling shelf.** One guide or shelf item a day (the Section 3.2 and 3.6 lists, the affiliate lane, the member affiliate programs), then repeat. |
 

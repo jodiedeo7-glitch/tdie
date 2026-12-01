@@ -71,9 +71,6 @@ import "../styles/template-skin.css";
 //   /resources/faceless-income-blueprint
 //   /resources/starter-map
 //   /resources/<pillar>-kit               , all twelve now live
-//   /shop/pretty-and-paid-plr-vault      , NOT /shop/plr-vault,
-//     which never shipped; an earlier version of this comment
-//     named the wrong route. The code below is correct.
 //   /shop/weekend-ecosystem
 //   /membership                            (Membership CTAs)
 //
@@ -319,9 +316,7 @@ paid: {
   // --- 4. Digital Products ------------------------------------
   // ⚠️ Blueprint carries two OPEN flags (segmentation across four pillars;
   //    page-4 [INSERT] placeholder). Route is live; flags are not fixed here.
-  // Vault slug resolved: /shop/pretty-and-paid-plr-vault is LIVE, 301 from
-  //    /shop/plr-vault shipped (action B.6). CTA links the canonical slug direct.
-  // affiliate: None, the product IS the recommendation. Empty is a PASS.
+  // Pretty & Paid PLR Vault retired 1 Dec 2026 (Jodie): never link it. Paid = Membership Standard.
   "Digital Products": {
     free: {
       label: "The First Product Kit",
@@ -330,10 +325,10 @@ paid: {
       href: "/resources/digital-products-kit",
     },
     paid: {
-      label: "Pretty & Paid PLR Vault™",
+      label: "The Monetization Edit, Membership Standard",
       blurb:
-        "A stocked library of done-for-you digital products you rebrand and sell as your own, with 20 new products added every month. $11/month, its own subscription.",
-      href: "/shop/pretty-and-paid-plr-vault",
+        "Build and sell your first digital product step by step inside the community, with real answers when you get stuck. $9/month.",
+      href: "/membership",
     },
     newsletter:
       "The first product doesn't have to be good. It has to exist. Weekly, why that isn't permission to be lazy.",
@@ -732,7 +727,7 @@ const NEWSLETTER_URL = "https://links.thedigitalincomeedit.com/page2";
     </article>
 
     <aside class="rail-right">
-      {slug !== "stuck-four-steps-earlier" && (
+      {(
       <div class="rail-card">
         <div class="eye">The Membership</div>
         <h3>Build it with women one step ahead</h3>
