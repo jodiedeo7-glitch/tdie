@@ -68,10 +68,10 @@ Get it here: ${L}
 
 // After launch weekend (WYS_REGULAR_AT) the same copy shows the regular price.
 const REG = [
- ['Launch weekend it\'s $27 (then $37).', 'It\'s $37, one payment.'],
- ['It\'s called The While-You-Sleep Storefront™. Launch weekend only, it\'s $27.', 'It\'s called The While-You-Sleep Storefront™. One payment of $37.'],
- ['Frame 3: The While-You-Sleep Storefront™. $27 launch weekend only 👇 (affiliate link sticker)', 'Frame 3: The While-You-Sleep Storefront™. One payment of $37 👇 (affiliate link sticker)'],
- ['It\'s $27 for launch weekend, then $37.', 'It\'s $37, one payment.']
+ ['Launch weekend it\'s $27 (then $37).', 'It\'s $47, one payment.'],
+ ['It\'s called The While-You-Sleep Storefront™. Launch weekend only, it\'s $27.', 'It\'s called The While-You-Sleep Storefront™. One payment of $47.'],
+ ['Frame 3: The While-You-Sleep Storefront™. $27 launch weekend only 👇 (affiliate link sticker)', 'Frame 3: The While-You-Sleep Storefront™. One payment of $47 👇 (affiliate link sticker)'],
+ ['It\'s $27 for launch weekend, then $37.', 'It\'s $47, one payment.']
 ];
 const regular = (t) => REG.reduce((acc, [a, b]) => acc.split(a).join(b), t);
 const postsReg = posts.map((q) => ({...q, text: regular(q.text)}));
@@ -96,7 +96,7 @@ const photos = await Promise.all(liveLooks.flatMap((look) => roles.map(async (r)
    <div class="wb2-grid">
     <div class="wb2-card"><span class="wb2-n">1</span><h3>When</h3><p><WysWhen wait="The affiliate program opens at the full launch on Friday 16 October 2026. Nothing to sign up for before then." launch="The affiliate program is open now. Get your link from Beacons (below)."/></p></div>
     <div class="wb2-card"><span class="wb2-n">2</span><h3>What you earn</h3><p>40% of each sale through your link, paid through Beacons.</p></div>
-    <div class="wb2-card"><span class="wb2-n">3</span><h3>The prices</h3><p><WysWhen wait="Launch weekend it&#39;s $27 (regular $37). After launch weekend it&#39;s $37 for everyone." regular="$37 for everyone, one payment."/></p></div>
+    <div class="wb2-card"><span class="wb2-n">3</span><h3>The prices</h3><p><WysWhen wait="Launch weekend it&#39;s $27 (regular $37). After launch weekend it&#39;s $37 for everyone." regular="$47 for everyone, one payment."/></p></div>
    </div>
    <div class="wb2-grid two">
     <div class="wb2-card must"><h3><WysWhen wait="Get your link on Friday" launch="Get your link"/></h3><p>Your affiliate link comes from Beacons: add The While-You-Sleep Storefront™ as an affiliate product in your own Beacons. Paste the link wherever these posts say {L}.</p></div>

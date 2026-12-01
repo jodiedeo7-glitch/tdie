@@ -231,7 +231,7 @@ const stats = [
       <div>
         <span class="fd-door-k"><WysWhen wait="New · standalone product · member presale opens Tuesday" presale="New · standalone product · member presale open" launch="New · standalone product · open now"/></span>
         <h3>The While-You-Sleep Storefront™</h3>
-        <p class="fd-tp"><WysWhen wait="<b>$27</b> launch weekend, then $37 · member presale opens Tuesday 13 October" presale="<b>$27</b> launch weekend from Friday 16 October, then $37 · member presale open now in Skool" launch="<b>$27</b> launch weekend, then $37 · open to everyone now" regular="<b>$37</b> · one payment"/></p>
+        <p class="fd-tp"><WysWhen wait="<b>$27</b> launch weekend, then $37 · member presale opens Tuesday 13 October" presale="<b>$27</b> launch weekend from Friday 16 October, then $37 · member presale open now in Skool" launch="<b>$27</b> launch weekend, then $37 · open to everyone now" regular="<b>$47</b> · one payment"/></p>
         <p class="fd-tl">Your Amazon storefront posts itself, every night while you sleep.</p>
         <p class="fd-tn">Tommy Kate's system: it plans the look, builds the Amazon list, makes the pins and writes the blog post. Set it up once. Barbie Pink, Grown Up in this photo is one of the looks it built.</p>
         <dl class="fd-fit"><dt>Yes if</dt><dd>you have an Amazon storefront and no time to keep feeding it.</dd><dt>Skip if</dt><dd>you're not an Amazon Associate or Influencer yet.</dd></dl>
@@ -307,7 +307,7 @@ const stats = [
       var ph = document.documentElement.getAttribute("data-wys-phase"), A = DOORS.A;
       if (ph === "presale") A.price = "Member presale open now in Skool · launch weekend $27 from Friday 16 October, then $37";
       if (ph === "launch" || ph === "regular") {
-        A.price = ph === "launch" ? "Open now · launch weekend $27, then $37" : "$37 one-time";
+        A.price = ph === "launch" ? "Open now · launch weekend $27, then $37" : "$47 one-time";
         A.moves[0] = "Get it today and do the 15-minute Quick Start tonight, so your first looks post while you sleep";
         A.cta = "Get the Storefront"; A.href = "/shop/while-you-sleep-storefront";
       }
