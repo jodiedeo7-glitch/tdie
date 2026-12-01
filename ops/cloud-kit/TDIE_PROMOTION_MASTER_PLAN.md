@@ -63,10 +63,8 @@ Rate classes: **A = weekly or more.** **B = every two weeks or more.** **C = eve
 | How I Batch & Schedule a Month of Pinterest in One 3-Hour Block | $9 | Beacons | B | SK TH FB PIN |
 | The First 30 Days After Your Site Goes Live | $17 | Beacons | B | SK TH FB PIN |
 | My 5-Minute Canva Pin Template Swap | $4 | Beacons | C | SK TH PIN |
-| 550+ BRILLIANT chatGPT prompts for your business | $2 | Beacons | C | SK TH PIN |
 | 150 UGC Brand Contacts | $15 | Beacons | C | SK TH |
 | Zero Income Claim Guide - 100 DFY Reels | $37 | Beacons | C | SK TH IG |
-| BONUS BUNDLE WITH RESELL RIGHTS | $27 | Beacons | C | SK TH |
 | The One and Done Money Stream | $27 | Beacons | C | TH only until the sales page is fixed (see Section 7) |
 | Pinterest Foundations™ | $27 (also in Standard) | Skool | C | TH PIN EM, never the Skool feed |
 
@@ -145,7 +143,7 @@ The Conversion Architect ($47), Claude Studio Kit ($57), The Faceless Launch For
 | **W3 3 PM** | Launch Checklist | Shopify Starter Kit | Challenge | Find Your Door | Starter Map | Offer Audit | One & Done free |
 | **W3 7 PM** | Operating Prompts™ | Earn With Skool + Skool referral | Batch a Month of Pinterest $9 | Membership Premium | Membership Standard | Storefront | The Brand Closet™ |
 | **W4 3 PM** | Blueprint | Cheat Sheet | Challenge | Launch Checklist | Find Your Door | Offer Audit | Shopify Starter Kit |
-| **W4 7 PM** | First 30 Days $17 | Vault shelf: 550+ prompts $2 and Canva Template Swap $4 | DFY spotlight (one service, rotating) | Weekend Ecosystem™ | AIM | Membership Premium | Vault shelf: UGC Contacts $15, Zero Income Claim Guide $37, Bonus Bundle $27 |
+| **W4 7 PM** | First 30 Days $17 | Vault shelf: Canva Template Swap $4 and Batch a Month of Pinterest $9 | DFY spotlight (one service, rotating) | Weekend Ecosystem™ | AIM | Membership Premium | Vault shelf: UGC Contacts $15 and Zero Income Claim Guide $37 |
 
 **Coverage in four weeks on Skool alone:** 9 free doors, Weekend Ecosystem™ ×3, Membership Premium ×4, Storefront ×2, Operating Prompts™ ×2, Membership Standard ×2, Offer Edit, Funnel Edit, Scaling & Systems, the AI Influencer line, the DFY roundup and one spotlight, six Value Vault guides, three affiliates. Everything else in Section 3 reaches Skool through the monthly cycle repeating with the next set of rotating items (the DFY spotlight cycles through all thirteen services; the two Vault shelf posts alternate their guides; the affiliate slots alternate Upside, Shopify, Leni Loves, Higgsfield, Amazon storefront). **Every item is therefore on Skool at least once in every 12 weeks, and the paid core at least once every 4.**
 
