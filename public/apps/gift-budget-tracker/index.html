@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gift Budget Tracker</title>
+<meta name="description" content="Plan every holiday gift, set a budget per person and watch what is left in real time.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cherry:#C8102E;--cherry-d:#9E0B22;--cream:#FFF6E9;--cream-2:#FBE9D2;--ink:#1A1417;--pink:#FF8AC2;--mint:#2F8F6B;--gold:#E8B04B;--line:#EAD3B8}
+*{box-sizing:border-box}
+body{margin:0;font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--cream);
+ background-image:linear-gradient(45deg,rgba(200,16,46,.06) 25%,transparent 25%,transparent 75%,rgba(200,16,46,.06) 75%),linear-gradient(45deg,rgba(200,16,46,.06) 25%,transparent 25%,transparent 75%,rgba(200,16,46,.06) 75%);
+ background-size:40px 40px;background-position:0 0,20px 20px;min-height:100vh}
+header{background:var(--cherry);color:var(--cream);padding:28px 16px 34px;text-align:center;position:relative}
+header:after{content:"";position:absolute;left:0;right:0;bottom:-14px;height:14px;
+ background:linear-gradient(45deg,var(--cherry) 25%,var(--cream) 25%,var(--cream) 50%,var(--cherry) 50%,var(--cherry) 75%,var(--cream) 75%);background-size:28px 28px}
+.kick{letter-spacing:.28em;font-weight:700;font-size:12px;text-transform:uppercase;opacity:.9}
+h1{font-family:'Abril Fatface',serif;font-weight:400;font-size:clamp(34px,7vw,56px);margin:6px 0 4px;line-height:1.05}
+header p{margin:0;font-size:16px}
+main{max-width:980px;margin:0 auto;padding:36px 16px 60px}
+.card{background:#fff;border:2px solid var(--ink);border-radius:18px;box-shadow:6px 6px 0 var(--cherry);padding:20px;margin-bottom:22px}
+h2{font-family:'Abril Fatface',serif;font-weight:400;font-size:26px;margin:0 0 12px;color:var(--cherry)}
+.totals{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}
+.stat{background:var(--cream-2);border-radius:14px;padding:12px 14px;border:1.5px solid var(--line)}
+.stat b{display:block;font-family:'Abril Fatface',serif;font-weight:400;font-size:28px}
+.stat span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.bar{height:22px;border-radius:999px;background:var(--cream-2);border:2px solid var(--ink);overflow:hidden}
+.bar i{display:block;height:100%;background:repeating-linear-gradient(45deg,var(--cherry) 0 12px,var(--cherry-d) 12px 24px);transition:width .3s}
+.bar.over i{background:repeating-linear-gradient(45deg,#111 0 12px,#444 12px 24px)}
+.barlabel{display:flex;justify-content:space-between;font-size:13px;margin-top:6px;font-weight:500}
+form.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+label{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;display:flex;flex-direction:column;gap:4px;flex:1;min-width:140px}
+input,select{font:inherit;font-size:16px;padding:10px 12px;border:2px solid var(--ink);border-radius:10px;background:var(--cream);color:var(--ink);text-transform:none;letter-spacing:0;font-weight:400}
+button{font:inherit;font-weight:700;cursor:pointer;border:2px solid var(--ink);border-radius:999px;padding:10px 18px;background:var(--cherry);color:#fff;box-shadow:3px 3px 0 var(--ink)}
+button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+button.ghost{background:#fff;color:var(--ink)}
+button.small{padding:6px 12px;font-size:13px;box-shadow:2px 2px 0 var(--ink)}
+.person{border:2px solid var(--ink);border-radius:16px;margin-bottom:16px;overflow:hidden;background:#fff}
+.phead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--cream-2);padding:12px 16px;border-bottom:2px solid var(--ink)}
+.phead h3{margin:0;font-family:'Abril Fatface',serif;font-weight:400;font-size:22px}
+.pmeta{font-size:14px}
+.pmeta .left{font-weight:700;color:var(--mint)}
+.pmeta .left.neg{color:var(--cherry)}
+.pbody{padding:12px 16px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:6px 4px;border-bottom:1.5px solid var(--line)}
+td{padding:8px 4px;border-bottom:1px dashed var(--line);vertical-align:middle}
+.pill{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px;border:1.5px solid var(--ink);cursor:pointer;user-select:none}
+.s-idea{background:#fff}.s-bought{background:var(--gold)}.s-wrapped{background:var(--cherry);color:#fff}
+.empty{text-align:center;padding:30px 10px;font-size:16px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:8px}
+.addgift{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.addgift input{flex:1;min-width:120px;padding:8px 10px;font-size:15px}
+.x{background:none;border:none;box-shadow:none;color:var(--cherry);font-size:18px;padding:2px 6px}
+.edit{background:none;border:none;box-shadow:none;color:var(--ink);font-size:13px;text-decoration:underline;padding:2px 6px}
+footer{text-align:center;font-size:13px;padding:0 16px 30px}
+@media (max-width:620px){.totals{grid-template-columns:1fr}td,th{font-size:13px}}
+@media print{
+ body{background:#fff}header{background:#fff;color:var(--ink);border-bottom:3px solid var(--cherry)}header:after{display:none}
+ .noprint{display:none!important}.card,.person{box-shadow:none;break-inside:avoid}h1,h2{color:var(--cherry)}
+ .pill{border:1px solid #000}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="kick">Holiday 2026</div>
+ <h1>Gift Budget Tracker</h1>
+ <p>Every person, every gift, every dollar, in one cheerful place.</p>
+</header>
+<main>
+ <section class="card">
+  <h2>The big picture</h2>
+  <div class="totals">
+   <div class="stat"><span>Total budget</span><b id="tBudget">$0</b></div>
+   <div class="stat"><span>Spent</span><b id="tSpent">$0</b></div>
+   <div class="stat"><span>Remaining</span><b id="tLeft">$0</b></div>
+  </div>
+  <div class="bar" id="tBarWrap"><i id="tBar" style="width:0%"></i></div>
+  <div class="barlabel"><span id="tPct">0% of budget used</span><span id="tCount">0 gifts</span></div>
+ </section>
+
+ <section class="card noprint">
+  <h2>Add a person</h2>
+  <form class="row" id="personForm">
+   <label>Name<input id="pName" required maxlength="60" placeholder="Mom"></label>
+   <label>Budget ($)<input id="pBudget" type="number" min="0" step="0.01" required placeholder="75"></label>
+   <button type="submit">Add person</button>
+  </form>
+ </section>
+
+ <section id="people"></section>
+
+ <div class="actions noprint">
+  <button class="ghost" id="printBtn" type="button">Print my list</button>
+  <button class="ghost" id="exportBtn" type="button">Download a backup</button>
+  <label class="noprint" style="flex:0 0 auto;min-width:0"><span style="display:none">Restore</span><input type="file" id="importFile" accept="application/json" style="display:none"></label>
+  <button class="ghost" id="importBtn" type="button">Restore a backup</button>
+  <button class="ghost" id="clearBtn" type="button">Start over</button>
+ </div>
+</main>
+<footer>Your list saves automatically in this browser on this device. Use "Download a backup" to move it to another device.</footer>
+<script>
+const KEY='gift-budget-tracker-v1';
+const STATUSES=['idea','bought','wrapped'];
+let state={people:[]};
+try{const raw=localStorage.getItem(KEY);if(raw)state=JSON.parse(raw)}catch(e){}
+if(!state||!Array.isArray(state.people))state={people:[]};
+const $=id=>document.getElementById(id);
+const money=n=>(n<0?'-':'')+'$'+Math.abs(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const num=v=>{const n=parseFloat(v);return isFinite(n)&&n>=0?Math.round(n*100)/100:0};
+const uid=()=>Math.random().toString(36).slice(2,10);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
+function spentOf(p){return p.gifts.filter(g=>g.status!=='idea').reduce((a,g)=>a+num(g.cost),0)}
+function render(){
+ const budget=state.people.reduce((a,p)=>a+num(p.budget),0);
+ const spent=state.people.reduce((a,p)=>a+spentOf(p),0);
+ const gifts=state.people.reduce((a,p)=>a+p.gifts.length,0);
+ $('tBudget').textContent=money(budget);$('tSpent').textContent=money(spent);$('tLeft').textContent=money(budget-spent);
+ const pct=budget>0?spent/budget*100:0;
+ $('tBar').style.width=Math.min(pct,100)+'%';$('tBarWrap').classList.toggle('over',pct>100);
+ $('tPct').textContent=Math.round(pct)+'% of budget used'+(pct>100?' (over budget)':'');
+ $('tCount').textContent=gifts+(gifts===1?' gift':' gifts');
+ const wrap=$('people');
+ if(!state.people.length){wrap.innerHTML='<div class="card empty">No one on your list yet. Add your first person above.</div>';return}
+ wrap.innerHTML=state.people.map(p=>{
+  const s=spentOf(p),left=num(p.budget)-s;
+  const rows=p.gifts.map(g=>`<tr data-g="${g.id}"><td>${esc(g.name)}</td><td>${money(num(g.cost))}</td>
+   <td><span class="pill s-${g.status}" data-act="status" title="Tap to change status">${g.status[0].toUpperCase()+g.status.slice(1)}</span></td>
+   <td class="noprint" style="text-align:right"><button class="edit" data-act="editGift">Edit</button><button class="x" data-act="delGift" aria-label="Remove gift">&times;</button></td></tr>`).join('');
+  return `<div class="person" data-p="${p.id}">
+   <div class="phead"><h3>${esc(p.name)}</h3>
+    <div class="pmeta">Budget <b>${money(num(p.budget))}</b> · Spent <b>${money(s)}</b> · <span class="left ${left<0?'neg':''}">${left<0?'Over by '+money(-left):money(left)+' left'}</span></div>
+    <div class="noprint"><button class="small ghost" data-act="editPerson">Edit</button> <button class="small ghost" data-act="delPerson">Remove</button></div></div>
+   <div class="pbody">
+    ${p.gifts.length?`<table><thead><tr><th>Gift</th><th>Cost</th><th>Status</th><th class="noprint"></th></tr></thead><tbody>${rows}</tbody></table>`:'<p style="margin:4px 0">No gifts yet.</p>'}
+    <form class="addgift noprint" data-act="addGift"><input name="g" required maxlength="80" placeholder="Gift idea"><input name="c" type="number" min="0" step="0.01" placeholder="Cost ($)" style="max-width:130px"><button class="small" type="submit">Add gift</button></form>
+   </div></div>`}).join('');
+}
+$('personForm').addEventListener('submit',e=>{e.preventDefault();const name=$('pName').value.trim();if(!name)return;
+ state.people.push({id:uid(),name,budget:num($('pBudget').value),gifts:[]});$('pName').value='';$('pBudget').value='';save();render();$('pName').focus()});
+$('people').addEventListener('submit',e=>{const f=e.target.closest('form[data-act="addGift"]');if(!f)return;e.preventDefault();
+ const p=state.people.find(x=>x.id===f.closest('.person').dataset.p);const name=f.g.value.trim();if(!p||!name)return;
+ p.gifts.push({id:uid(),name,cost:num(f.c.value),status:'idea'});save();render();
+ const nf=document.querySelector(`.person[data-p="${p.id}"] form input[name=g]`);if(nf)nf.focus()});
+$('people').addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b||b.tagName==='FORM')return;
+ const pe=b.closest('.person');const p=state.people.find(x=>x.id===pe.dataset.p);if(!p)return;const act=b.dataset.act;
+ const tr=b.closest('tr');const g=tr?p.gifts.find(x=>x.id===tr.dataset.g):null;
+ if(act==='status'&&g){g.status=STATUSES[(STATUSES.indexOf(g.status)+1)%3]}
+ else if(act==='delGift'&&g){p.gifts=p.gifts.filter(x=>x!==g)}
+ else if(act==='editGift'&&g){const n=prompt('Gift name',g.name);if(n===null)return;const c=prompt('Cost ($)',g.cost);if(c===null)return;if(n.trim())g.name=n.trim();g.cost=num(c)}
+ else if(act==='editPerson'){const n=prompt('Name',p.name);if(n===null)return;const bud=prompt('Budget ($)',p.budget);if(bud===null)return;if(n.trim())p.name=n.trim();p.budget=num(bud)}
+ else if(act==='delPerson'){if(!confirm('Remove '+p.name+' and their gifts?'))return;state.people=state.people.filter(x=>x!==p)}
+ else return; save();render()});
+$('printBtn').onclick=()=>window.print();
+$('exportBtn').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}));a.download='gift-budget-backup.json';a.click()};
+$('importBtn').onclick=()=>$('importFile').click();
+$('importFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());if(Array.isArray(d.people)){state=d;save();render()}else alert('That file is not a Gift Budget Tracker backup.')}catch(err){alert('That file could not be read.')}e.target.value=''};
+$('clearBtn').onclick=()=>{if(confirm('Clear your whole list? This cannot be undone.')){state={people:[]};save();render()}};
+render();
+</script>
+</body>
+</html>
