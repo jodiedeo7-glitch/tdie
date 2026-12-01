@@ -330,6 +330,7 @@ Release is on hold. Publish nothing for this product. Dates below are planning f
 - No public presale.
 - Public launch: Sat 10 Oct 2:00 pm through Mon 12 Oct 11:59 pm Eastern at $27 against regular $37.
 - Regular price: Tue 13 Oct onward, $37. Launch member pricing/code off.
+- Price raised to $47, one payment, on 1 Dec 2026 (Jodie, 13 Nov 2026). $47 is the current regular price; the $37 lines above are history.
 - Member affiliate program: 40% through Beacons no earlier than public launch Sat 10 Oct 2:00 pm. Never state the rate on Facebook, Instagram or the sales page.
 
 ## Claims

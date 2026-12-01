@@ -28,7 +28,7 @@
 1. **Strangers find us** through Pinterest pins (to Skool pages), Threads, Instagram, the Facebook group and Amazon pins.
 2. **They take something free.** Find Your Door quiz, The Weekend Build Challenge, The Faceless Income Blueprint™, the checklist, the cheat sheet, the Shopify Starter Kit, the One-Sentence Offer tool. Free is the door. Every free thing leads to an email list.
 3. **Email turns them into buyers.** The challenge emails already sell Membership Standard and The Weekend Ecosystem™. The new 5-email follow-up (Section 8) sits behind the free kits.
-4. **First purchase is small.** Value Vault guides at $2 to $19, The Operating Prompts™ at $19, The While-You-Sleep Storefront™ at $37.
+4. **First purchase is small.** Value Vault guides at $2 to $19, The Operating Prompts™ at $19, The While-You-Sleep Storefront™ at $47 (raised from $37 on 1 Dec 2026, Jodie, 13 Nov 2026).
 5. **Then the big three.** The Weekend Ecosystem™ at $97, the Offer Edit, Funnel Edit and Scaling & Systems modules, and Membership.
 6. **Members who want it done for them** buy a DFY service ($97 to $350). Members who want to earn buy the Weekend Ecosystem™ affiliate program (30%) or Storefront affiliate (40%).
 7. **Alongside everything**, the affiliate lane (Amazon, Brand Closet, Earn With Skool, AIM and others) earns on the audience we already have.
@@ -76,7 +76,7 @@ Rate classes: **A = weekly or more.** **B = every two weeks or more.** **C = eve
 | Item | Price | Where it lives | Rate | Channels |
 |---|---|---|---|---|
 | The Weekend Ecosystem™ | $97 or 3 × $33.33 | `/shop/weekend-ecosystem` | A | SK TH FB IG EM SHOP |
-| The While-You-Sleep Storefront™ | $37 | Beacons | A | SK TH FB PIN IG (also @itstommykate per Decision 126) |
+| The While-You-Sleep Storefront™ | $47 (from 1 Dec 2026) | Beacons | A | SK TH FB PIN IG (also @itstommykate per Decision 126) |
 | The Offer Edit | $37 | Skool classroom | A | SK TH FB PIN |
 | The Funnel Edit | $37 | Skool classroom | B | SK TH FB PIN |
 | Scaling & Systems | $97 | Skool classroom | B | SK TH FB PIN |
