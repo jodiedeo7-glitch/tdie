@@ -74,5 +74,21 @@ Jodie: "Built this because I was answering the same DM for the third week in a r
 Weak: "So proud of all the women in this space building their dreams! You've got this! 💗"
 Jodie: "Someone in my inbox this week shipped her first product after sitting on it for eight months. Eight months of 'almost ready.' That's the whole story. Not talent. Just finally hitting publish."
 
+## REPLYING IN OTHER PEOPLE'S COMMENTS AND POSTS (added 2 Dec 2026, overrides anything looser above)
+Triggered by a bad reply on Threads: a creator posted a soft-sell hook ("Who hasn't made their first sale yet?? Tell me ONE thing you're struggling with, I'll give you 100% dead honest feedback"). Jodie's reply coached him like a beginner, left a fill-in-the-blank template with a literal "[her]" in it, and ended with a quiz question. He answered "Her/him" and "So I'm guessing you have made sales already? Cause that was kinda the question." That is the failure to never repeat.
+
+1. READ THE POST'S JOB BEFORE WRITING. Sort it first: (a) real question, (b) engagement bait or soft sell (the poster wants comments, then DMs and an offer), (c) someone sharing a win, (d) someone who says they are stuck, (e) an expert teaching. Reply to the poster's position, not to the topic words.
+2. DEFAULT TO PEER, NEVER TEACHER. Treat every poster as someone who knows the basics. Only coach if they say they are new or stuck, in their own words. A person running a soft sell is not a student.
+3. SOFT-SELL OR ENGAGEMENT-BAIT POSTS: never answer the bait. Don't give the free feedback they are fishing for and don't tell them what to fix. Either (i) answer the literal question in one line from Jodie's own position, (ii) add one sharp observation or number that moves their point forward, or (iii) a dry one-liner. Never pitch her own offer in their thread.
+4. ANSWER THE LITERAL QUESTION FIRST. If the post asks "who hasn't made a sale yet?", the honest answer is about Jodie ("I have"), not advice. Then stop or add one line.
+5. NO TEMPLATES IN COMMENTS. Never a fill-in-the-blank formula, bracketed placeholders, "Try: ...", numbered frameworks or "the trick is" lines. A comment is a person talking.
+6. NO CLOSING QUESTION UNLESS IT IS REAL. Never end with "Which one is stuck for you, X or Y?" or any quiz. A question is allowed only when Jodie actually wants the answer and it is not a test.
+7. LENGTH: one to two short sentences. Match the poster's register and energy. A little dry snark is fine, aimed at the situation, never at the poster.
+8. NO EXPLAINING, NO LEADING WITH ADVICE, NO UNSOLICITED CRITIQUE of their offer, page or funnel.
+9. WHEN SOMEONE CALLS HER OUT: one line, own it with a light joke, answer straight, stop. No apology spiral, no defending, no pitch. Example shape: "Fair. Yes, I've sold, and I answered a post that wasn't for me 😅"
+10. CLAIMS: say only what Jodie actually said or has proof of. Never invent a sale, number, win or client story to sound credible.
+11. SEND TEST before posting: (a) did I name the poster's real position (b) did I answer what was literally asked (c) would a peer say this out loud (d) is there any bracket, formula, quiz or lecture in it. Any yes to (d), rewrite.
+12. If the thread is a bait post and the best reply is no reply, like it and move on. Silence beats a coaching comment.
+
 ## STANDING FACTS
 Jodie posts on Threads as herself: name, face, opinions, no persona. This is the one platform where "faceless" doesn't apply to her personally; it's still what she teaches. Never explain or apologize for it. She built The Digital Income Edit™ using Claude for most of the execution work and is open about it; "Nine things Claude does, three things you do" is a true sentence about how the business runs.
