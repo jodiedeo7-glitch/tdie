@@ -1,6 +1,6 @@
 # WYS master: workflow and Tommy Kate Halloween approved reference (7 Oct 2026)
 
-> SINGLE ACTIVE WYS AUTHORITY. Read this entire file before WYS work. Generation is PAUSED; provider/model are unverified. The reference export and complete operating rules are consolidated here.
+> SINGLE ACTIVE WYS AUTHORITY. Read this entire file before WYS work. There is NO release hold (Jodie, 5 Dec 2026); provider/model for image generation are unverified. The reference export and complete operating rules are consolidated here.
 
 Source: Jodie's upload Tommy-Kate-Halloween-Cloud-Handoff.zip, prepared 2026-10-07T18:20:03.097205+00:00 (UTC). Two looks: Pretty Wicked entryway (home-decor) and Ghoul Fuel coffee bar. Jodie, 7 Oct 2026: this pack is the current WYS reference example for sourcing, prompts and content preparation. The photos are approved styling examples. Affiliate destinations and publication are still pending. This is not evidence that the whole automated workflow passed. Nothing in the pack is live.
 
@@ -311,7 +311,7 @@ Updated 4 Oct 2026. Read current canon and verify live checkout/listing state be
 
 ## Release hold
 
-Release is on hold. Publish nothing for this product. Dates below are planning facts only and do not authorize posting, launch, checkout activation, delivery release or affiliate activation.
+**NO HOLD (Jodie, 5 Dec 2026).** The While-You-Sleep Storefront™ is live and sold publicly at $47 (see canon.json). There is no release hold: posting, promotion, scheduling, checkout, delivery and affiliates are all allowed like any other canon.json offer. Every earlier hold, pause or website-only-exception line in this file is superseded. Only WYS image generation stays unverified (provider/model unknown).
 
 ## Campaign structure
 
