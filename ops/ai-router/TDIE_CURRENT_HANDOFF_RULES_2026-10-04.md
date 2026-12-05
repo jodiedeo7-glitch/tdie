@@ -21,8 +21,8 @@ Copy room specifications directly from the current world source, never from memo
 Golden retriever in most photos; optional in the loft background. Hello Kitty and Kuromi are scoped home plushie exceptions only, not product-design permission.
 Keep Premium DFY Content Calendar (SOP 15), Daily Prompts/Daily Edits (SOP 16), and WYS separate. Decision 128 expressly leaves the Daily Edits universal look unchanged. Do not transfer Tommy Kate's named world into SOP 16.
 
-WYS: HOLD
-Founder instruction: release is on hold. Publish nothing for The While-You-Sleep Storefront™. These dates are planning facts, not authorization to publish, schedule a promotion, activate a checkout, release delivery or activate affiliates. Reverify release evidence and explicit clearance first.
+WYS: NO HOLD (Jodie, 5 Dec 2026)
+The While-You-Sleep Storefront™ is live and sold publicly at $47. There is no release hold; promote, schedule and link it normally. The dates below are history.
 Eastern time:
 - Name publicly from Monday 5 October 2026 only when the hold is lifted.
 - Standard Skool-member presale: Thursday 8 October 4:00 pm to Saturday 10 October 2:00 pm; $17; exactly 20 Standard spots.
