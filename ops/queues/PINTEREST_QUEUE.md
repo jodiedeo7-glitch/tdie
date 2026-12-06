@@ -268,3 +268,42 @@ Owner Claude (pinterest-owner.json verified), Metricool only, brand 7142540. Pre
 | 2026-12-05 17:00 | core-2026-12-05-1700-i28 | Faceless Digital Marketing for Beginners | Faceless Brand Voice for Beginners: Write Three Rules for How You Sound | 446168402 |
 
 CHECKPOINT: none outstanding. Next run (6 Dec) builds 6-12 Dec; check per-day counts first.
+
+
+## 6-12 Dec 2026 (28 core pins, Skool destination)
+Built by the weekly factory under the no-packet fallback (0 core Skool pins were scheduled for 6-13 Dec). Images in pins-public/ (commit 0fed1382), all HTTP 200. Scheduled via Metricool, read back per day: 4 per day at 08:00, 11:00, 14:00, 17:00 ET, pinLink https://www.skool.com/thedigitalincomeedit/about, status PENDING (scheduled, not published).
+
+| Slot | Pin id | Board | Title | Metricool id |
+|---|---|---|---|---|
+| 2026-12-06 08:00 | j01 | Beginner Online Business Ideas | Digital Product Description Ideas: Five Short Lines That Answer What Do I Get | 456135937 |
+| 2026-12-06 11:00 | j02 | Faceless Content Ideas | Holiday Content Planning for Beginners: Three Easy Posts for the Last Week of December | 456136267 |
+| 2026-12-06 14:00 | j03 | Passive Income Ideas for Beginners | Customer Questions Log for Beginners: Track What Buyers Ask So You Answer It Once | 456136285 |
+| 2026-12-06 17:00 | j04 | Faceless Digital Marketing for Beginners | Pinterest Pin Photo Ideas for Beginners: Pick One Clear Subject and Leave Room for Text | 456136302 |
+| 2026-12-07 08:00 | j05 | Beginner Online Business Ideas | How to Write a Welcome Post for a Free Community: Three Short Paragraphs That Work | 456136317 |
+| 2026-12-07 11:00 | j06 | Faceless Content Ideas | Online Business Goals for Beginners: Set One January Goal and One Weekly Action | 456136329 |
+| 2026-12-07 14:00 | j07 | Passive Income Ideas for Beginners | Faceless Instagram Ideas for Beginners: Five Post Types You Can Make Without Your Face | 456136343 |
+| 2026-12-07 17:00 | j08 | Faceless Digital Marketing for Beginners | Repurpose a Blog Post Into Five Pins: Change the Hook and Keep the Same Lesson | 456136356 |
+| 2026-12-08 08:00 | j09 | Beginner Online Business Ideas | Simple Business Dashboard for Beginners: Four Numbers on One Page You Check Weekly | 456136368 |
+| 2026-12-08 11:00 | j10 | Faceless Content Ideas | Product Bundle Ideas for Beginners: Group Three Related Items Around One Clear Result | 456136382 |
+| 2026-12-08 14:00 | j11 | Passive Income Ideas for Beginners | How to Test a Digital Product Before You Sell It: Ask Three Readers to Try It First | 456136398 |
+| 2026-12-08 17:00 | j12 | Faceless Digital Marketing for Beginners | Business Tool Checklist for Beginners: Choose Tools by the Job, Not by the Hype | 456136415 |
+| 2026-12-09 08:00 | j13 | Beginner Online Business Ideas | Reader Persona for Beginners: Write One Paragraph About the Woman You Want to Help | 456136432 |
+| 2026-12-09 11:00 | j14 | Faceless Content Ideas | Pinterest Text Overlay Tips: Keep Pin Headlines Short Enough to Read on a Phone | 456136897 |
+| 2026-12-09 14:00 | j15 | Passive Income Ideas for Beginners | Faceless Brand Colors for Beginners: Pick Three Colors and Use Them Every Time | 456136941 |
+| 2026-12-09 17:00 | j16 | Faceless Digital Marketing for Beginners | Customer Journey Map for Beginners: Follow the Path From First Visit to First Purchase | 456136965 |
+| 2026-12-10 08:00 | j17 | Beginner Online Business Ideas | Free Checklist Ideas for Beginners: Turn One Process Into a One Page Download | 456136990 |
+| 2026-12-10 11:00 | j18 | Faceless Content Ideas | Beginner Blogging Schedule: Publish One Helpful Post a Week Without Burning Out | 456137006 |
+| 2026-12-10 14:00 | j19 | Passive Income Ideas for Beginners | Work From Home Boundaries for Beginners: Set Start and Stop Times You Can Keep | 456137017 |
+| 2026-12-10 17:00 | j20 | Faceless Digital Marketing for Beginners | Refund Policy Basics for Digital Products: Write Plain Rules Buyers Read in a Minute | 456137035 |
+| 2026-12-11 08:00 | j21 | Beginner Online Business Ideas | Social Proof for Beginners: Collect Honest Feedback Without Faking Any Reviews | 456137059 |
+| 2026-12-11 11:00 | j22 | Faceless Content Ideas | Digital Product Cover Design: Four Things a Buyer Should See in One Glance | 456137072 |
+| 2026-12-11 14:00 | j23 | Passive Income Ideas for Beginners | Small Business Habits for Beginners: A Ten Minute Friday Review That Sets Up Next Week | 456137092 |
+| 2026-12-11 17:00 | j24 | Faceless Digital Marketing for Beginners | Skool Community Ideas for Beginners: Five Posts That Help New Members Start Talking | 456137109 |
+| 2026-12-12 08:00 | j25 | Beginner Online Business Ideas | AI Tools for Business Beginners: Use AI for First Drafts and Keep the Final Edit Yours | 456137132 |
+| 2026-12-12 11:00 | j26 | Faceless Content Ideas | Learn a New Business Skill Without Overwhelm: One Lesson, One Project, One Note | 456137152 |
+| 2026-12-12 14:00 | j27 | Passive Income Ideas for Beginners | January Content Ideas for Beginners: Plan Fresh Start Posts Your Readers Will Save | 456137168 |
+| 2026-12-12 17:00 | j28 | Faceless Digital Marketing for Beginners | Check Your Links Before You Share: A Five Minute Pre-Publish Test for Every Post | 456137184 |
+
+NOTE: published 5 Dec 14:00 core pin (Metricool 449725041) carries a Beacons free-guide pinLink, not Skool /about, creationDate 2026-12-01 11:49. Not changed by this run; needs a look.
+
+CHECKPOINT 6 Dec 02:35 ET: all 28 pins built, QA'd at full size, scheduled and verified. Next item: next weekly run (13 Dec) counts 13-20 Dec.
