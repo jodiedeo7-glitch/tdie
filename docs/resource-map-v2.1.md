@@ -4,6 +4,10 @@
 
 ---
 
+> **Retired product note (1 Dec 2026).** Pretty & Paid PLR Vault™ ended 30 November 2026 (Decision 134). Every mention of it below is a historical record only. Do not promote, link or rebuild it. Digital Products readers now route to Membership Standard, which includes The TDIE PLR Vault™.
+
+---
+
 ## STATUS OF THIS DOCUMENT
 
 This is a surgical update of Resource Map v2.0, reconciled against **Corrections & Decisions Record v2.1** and the repo audit of **24 July 2026**. Only factually stale states (live/not-live) and resolved conflicts have changed; every finding, reasoning note, and standing rule from v2.0 is preserved verbatim.
@@ -221,7 +225,7 @@ Word counts are the audit's stripped-tag approximation and are directional, not 
 | Field | Value |
 |---|---|
 | **Free resource** | **Faceless Income Blueprint™** — built, live at `/resources/faceless-income-blueprint`. ⚠️ **FLAG — two open items.** (1) **Load-bearing across three pillars** (4, 5 via Lead²Engine, 10) — requires welcome-sequence segmentation on entry pillar. Record v1.2 open item 1: **OPEN, no decision made.** (2) **Live placeholder** — page 4 ships as `[ INSERT ... ]`. Record v1.1 action 4.20 / Record v1.2 open item 4: **OPEN.** A live money link in a lead magnet in readers' hands. |
-| **Paid resource** | **Pretty & Paid PLR Vault™** — $11/mo standalone subscription. Off-ladder. 6 rebrandable products + 3 AI transformation workflows, refreshed monthly. **Canon route:** `/shop/pretty-and-paid-plr-vault/` with a 301 from any existing PLR Vault URL (Record v1.1, action 4.8). **Live route:** `/shop/plr-vault` — **the 301 has not shipped and the slug has not changed.** ⚠️ **FLAG — naming defect, live.** The repo never once uses the canonical full name. See Part 3, Finding 3. |
+| **Paid resource** | **Membership Standard** ($9/month after a 7-day free trial), which includes The TDIE PLR Vault™ (Decision 134). Live route: `/membership`. **RETIRED 30 Nov 2026 (Decision 134).** Pretty & Paid PLR Vault™ has ended and is no longer sold, linked or named on the site. Its old routes 301 to `/shop`. |
 | **Affiliate recommendation** | `None — not relevant to this pillar.` The product *is* the recommendation. A reader who has just been taught to build and sell their own digital product does not need a third-party tool referral in the same breath — and the honest tool answer (Canva, for the artwork) belongs to Pillar 3, where it is the pillar's own affiliate. **Empty is correct and is a PASS.** |
 | **Related pillars** | **Affiliate Marketing** — the sibling monetization route; readers should understand the tradeoff before choosing. · **Content Creation** — the product is made of content; the skills are upstream. · **Passive Income** — where "I built one product" becomes "I built a system." |
 | **Newsletter CTA** | "The first product doesn't have to be good. It has to exist. Weekly, why that isn't permission to be lazy." |
@@ -406,6 +410,8 @@ Combined with Part 1: no live article is a pillar by title *or* by length. The s
 
 ## Finding 3 — The Vault's canonical name appears nowhere on the live site
 
+**RETIRED 30 Nov 2026 (Decision 134).** Pretty & Paid PLR Vault™ has ended and is no longer sold, linked or named on the site. Its old routes 301 to `/shop`. This finding is closed; the table below is kept as history only.
+
 Record v1.1, Decision 4 established the canonical name: **Pretty & Paid PLR Vault™.** The repo:
 
 | Form | Occurrences | Status |
@@ -424,6 +430,8 @@ The short form is permitted **on second reference only, within a document that h
 ---
 
 ## Finding 4 — The membership page contradicts the Vault page, live
+
+**RETIRED 30 Nov 2026 (Decision 134).** Pretty & Paid PLR Vault™ has ended and is no longer sold, linked or named on the site. Its old routes 301 to `/shop`. This finding is closed; kept as history only.
 
 `membership.astro:21` — *"Premium — $9/mo ... including the PLR Vault™"*
 `shop/plr-vault.astro:21` — **$11/month**, standalone
@@ -624,7 +632,7 @@ Decisions this document surfaces and does not make.
 |---|---|
 | `AI & Automation` | v2.0, category label decision |
 | `Automation` *(standalone category label)* | v2.0, category label decision |
-| `Pretty & Paid Digital Vault` | Record v1.1 — **confirmed live, 3 occurrences** |
+| `Pretty & Paid Digital Vault` | Record v1.1. Product retired 30 Nov 2026 (Decision 134); any mention of it is now a hard fail |
 | `PLR Vault` *(as first reference)* | Record v1.1 — **confirmed live, 12 occurrences** |
 
 ---
@@ -637,7 +645,7 @@ Decisions this document surfaces and does not make.
 | # | Action |
 |---|---|
 | **A.1** | **Starter Map, live on Beacons — The Ads Edit™ → VIP, $27/month.** Record v1.2 action 15.2, unshipped. A live money page is telling readers the wrong price. Nothing else ships first. |
-| **A.2** | **`shop/plr-vault.astro` lines 5, 6, 10 — remove `Pretty & Paid Digital Vault`.** A banned variant in the `<title>` and meta description is in every search result and every share preview. |
+| **A.2** | **Closed, product retired 30 Nov 2026 (Decision 134).** ~~**`shop/plr-vault.astro` lines 5, 6, 10 — remove `Pretty & Paid Digital Vault`.** A banned variant in the `<title>` and meta description is in every search result and every share preview.~~ |
 | **A.3** | **`membership.astro:21` — remove the Vault from the Premium inclusion list.** Record v1.1 action 4.14. Two live pages sell the same product two ways. |
 
 ## Routing implementation
@@ -649,8 +657,8 @@ Decisions this document surfaces and does not make.
 | B.3 | **Re-tag `business-that-runs-without-you.astro:9`** — `Automation` → `Automation & Paid Traffic` |
 | B.4 | **`learn/index.astro:14–15`** — remove both non-canon labels from the Library index |
 | B.5 | **Build `/resources/canva-crash-course`** — the asset exists; only the page is missing. Cheapest free-resource route on the map. |
-| B.6 | **Slug the Vault to `/shop/pretty-and-paid-plr-vault/`, 301 from `/shop/plr-vault`.** Record v1.1 action 4.8, unshipped. |
-| B.7 | **All 12 `PLR Vault` short-form first references** → `Pretty & Paid PLR Vault™` |
+| B.6 | **Closed, product retired 30 Nov 2026 (Decision 134).** ~~**Slug the Vault to `/shop/pretty-and-paid-plr-vault/`, 301 from `/shop/plr-vault`.** Record v1.1 action 4.8, unshipped.~~ |
+| B.7 | **Closed, product retired 30 Nov 2026 (Decision 134).** ~~**All 12 `PLR Vault` short-form first references** → `Pretty & Paid PLR Vault™`~~ |
 
 ## Infrastructure
 
