@@ -307,3 +307,42 @@ Built by the weekly factory under the no-packet fallback (0 core Skool pins were
 NOTE: published 5 Dec 14:00 core pin (Metricool 449725041) carries a Beacons free-guide pinLink, not Skool /about, creationDate 2026-12-01 11:49. Not changed by this run; needs a look.
 
 CHECKPOINT 6 Dec 02:35 ET: all 28 pins built, QA'd at full size, scheduled and verified. Next item: next weekly run (13 Dec) counts 13-20 Dec.
+
+
+## 13-19 Dec 2026 (28 core pins, Skool destination) DONE
+Built under the no-packet fallback (0 core Skool pins were scheduled 13-19 Dec at run start; no READY ChatGPT packet in Drive). Images in pins-public/ commit 2cc52b7f, all HTTP 200. Scheduled via Metricool 13 Dec 02:21-02:23 ET, status PENDING (SCHEDULED, none PUBLISHED yet). Readback with getScheduledPosts for each day 13-19 Dec: exactly 4 core Skool pins per day at 08:00/11:00/14:00/17:00, correct board, title, text, alt text, pinLink https://www.skool.com/thedigitalincomeedit/about, media, time; no duplicates.
+Rules files opened this run (first line): WEEKLY_PINTEREST_PIN_FACTORY_BASE.md (NO-PACKET FALLBACK, 5 Nov 2026); CORE_PINTEREST_RECONCILIATION_2026-10-04.md ("# Core Pinterest reconciliation, 4 October 2026"); TDIE_PIN_RULES.md (PIN HEADLINE AND DESIGN STANDARD, 22 October 2026); TDIE_DESIGN_RULES.md ("# TDIE Design Rules (standing)"); AGENTS.md; router; handoff rules; canon.json parsed. pinterest-owner.json (Drive) names Claude, CORE_PINTEREST. Not opened: UTM_RULES.md, PLAN_PIN_TDIE.md (Drive TDIE Task Files), recovered Drive legacy files (no legacy pin used). Copy searched: no Pretty, PLR Vault, $11/month, em dash, price.
+| Slot (ET) | Id | Board | Title | Metricool id |
+|---|---|---|---|---|
+| 2026-12-13 08:00 | k01 | Beginner Online Business Ideas | Thank You Page Ideas for Digital Product Buyers: Four Short Lines to Include | 465964352 |
+| 2026-12-13 11:00 | k02 | Faceless Content Ideas | Content Swipe File for Beginners: Save Ideas You Love and Rewrite Them Your Way | 465964580 |
+| 2026-12-13 14:00 | k03 | Passive Income Ideas for Beginners | Pinterest Pin Testing for Beginners: Change One Thing at a Time and Compare | 465964603 |
+| 2026-12-13 17:00 | k04 | Faceless Digital Marketing for Beginners | How to Write Step by Step Instructions for a Digital Product Buyers Can Follow | 465964624 |
+| 2026-12-14 08:00 | k05 | Beginner Online Business Ideas | Newsletter Topic Ideas for Beginners: Build a Simple Topic Bank of Ten Ready Emails | 465964654 |
+| 2026-12-14 11:00 | k06 | Faceless Content Ideas | Customer Email Routine for Beginners: Check Twice a Day and Save Common Replies | 465964685 |
+| 2026-12-14 14:00 | k07 | Passive Income Ideas for Beginners | Evergreen vs Seasonal Content for Beginners: How to Mix Both in One Weekly Plan | 465964709 |
+| 2026-12-14 17:00 | k08 | Faceless Digital Marketing for Beginners | Faceless Video Ideas for Beginners: Five Screen Recording Topics You Can Film Today | 465964923 |
+| 2026-12-15 08:00 | k09 | Beginner Online Business Ideas | About Page Basics for Beginners: Four Short Sections That Welcome New Readers | 465964949 |
+| 2026-12-15 11:00 | k10 | Faceless Content Ideas | Digital Product Bonus Ideas: Add One Small Extra Buyers Will Actually Use | 465964965 |
+| 2026-12-15 14:00 | k11 | Passive Income Ideas for Beginners | Idea Capture System for Beginners: Keep One Notes List and Review It Each Friday | 465964982 |
+| 2026-12-15 17:00 | k12 | Faceless Digital Marketing for Beginners | Pinterest Posting Rhythm for Beginners: Pick a Pace You Can Keep All Month | 465965002 |
+| 2026-12-16 08:00 | k13 | Beginner Online Business Ideas | Weekly Business Goals for Beginners: Count Actions You Control, Not Outcomes | 465965021 |
+| 2026-12-16 11:00 | k14 | Faceless Content Ideas | Template Product Ideas for Beginners: Five Fill In Pages You Can Make This Weekend | 465965037 |
+| 2026-12-16 14:00 | k15 | Passive Income Ideas for Beginners | How to Use Reader Survey Answers: Sort Responses Into Three Piles for Content Ideas | 465965368 |
+| 2026-12-16 17:00 | k16 | Faceless Digital Marketing for Beginners | Plan a Digital Product in a Weekend: A Saturday Outline and Sunday Draft Schedule | 465965387 |
+| 2026-12-17 08:00 | k17 | Beginner Online Business Ideas | Link in Bio Page Ideas for Beginners: Four Simple Links to Put on Your Page | 465965400 |
+| 2026-12-17 11:00 | k18 | Faceless Content Ideas | Reply to Customer Questions Kindly: Three Short Templates for Small Businesses | 465965414 |
+| 2026-12-17 14:00 | k19 | Passive Income Ideas for Beginners | Text Shortcuts for Small Business Owners: Save Replies You Send Every Week | 465965435 |
+| 2026-12-17 17:00 | k20 | Faceless Digital Marketing for Beginners | Pinterest Pin Description Mistakes to Fix: Skip Keyword Stuffing and Hashtag Walls | 465965454 |
+| 2026-12-18 08:00 | k21 | Beginner Online Business Ideas | Digital Product Naming Check: Say the Name Out Loud and Test It Before Publishing | 465965473 |
+| 2026-12-18 11:00 | k22 | Faceless Content Ideas | Faceless Brand Photo Shot List: Eight Simple Images to Make in One Hour | 465966153 |
+| 2026-12-18 14:00 | k23 | Passive Income Ideas for Beginners | Slow Week in Your Business: Three Useful Things to Do Instead of Quitting | 465966164 |
+| 2026-12-18 17:00 | k24 | Faceless Digital Marketing for Beginners | Guide vs Template vs Course for Beginners: Start With the Smallest Format First | 465966172 |
+| 2026-12-19 08:00 | k25 | Beginner Online Business Ideas | Monday Plan for Beginners: Write Three Tasks the Night Before and Start Calm | 465966188 |
+| 2026-12-19 11:00 | k26 | Faceless Content Ideas | Accountability Partner for Online Business Beginners: A Simple Weekly Check In | 465966204 |
+| 2026-12-19 14:00 | k27 | Passive Income Ideas for Beginners | Free Guide Name Ideas for Beginners: Put the Result in the Title Readers Want | 465966223 |
+| 2026-12-19 17:00 | k28 | Faceless Digital Marketing for Beginners | Content Ideas From Reader Questions: Plan Posts Around Real Needs, Not Trends | 465966249 |
+
+NOTE: published 5 Dec 14:00 core pin (Metricool 449725041) still carries a Beacons free-guide pinLink, not Skool /about. Not changed by this run; needs a look.
+
+CHECKPOINT 13 Dec ~02:40 ET: all 28 pins built, QA'd, scheduled and verified. Next item: next weekly run (20 Dec) counts 20-27 Dec.
