@@ -22,7 +22,16 @@ export default defineConfig({
   integrations: [sitemap({
     // The While-You-Sleep Storefront™ buyer website is private (studio-<key>): never in the sitemap.
     // The Faceless Team™ buyer website is private too (team-<key>).
-    filter: (page) => {const p = new URL(page).pathname; return !p.startsWith('/weekend-ecosystem') && !p.includes('/while-you-sleep-storefront/studio-') && !p.includes('/while-you-sleep-storefront/jodie-inbox-') && !p.startsWith('/shop/the-faceless-team');},
+    filter: (page) => {
+      const p = new URL(page).pathname;
+      const noindexUtilityPages = ['/brand-reference', '/header-options', '/ig'];
+
+      return !p.startsWith('/weekend-ecosystem')
+        && !noindexUtilityPages.some((prefix) => p === prefix || p.startsWith(`${prefix}/`))
+        && !p.includes('/while-you-sleep-storefront/studio-')
+        && !p.includes('/while-you-sleep-storefront/jodie-inbox-')
+        && !p.startsWith('/shop/the-faceless-team');
+    },
   })],
   redirects: {
     '/shop/plr-vault': '/shop',
