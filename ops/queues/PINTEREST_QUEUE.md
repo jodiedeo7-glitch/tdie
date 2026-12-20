@@ -346,3 +346,41 @@ Rules files opened this run (first line): WEEKLY_PINTEREST_PIN_FACTORY_BASE.md (
 NOTE: published 5 Dec 14:00 core pin (Metricool 449725041) still carries a Beacons free-guide pinLink, not Skool /about. Not changed by this run; needs a look.
 
 CHECKPOINT 13 Dec ~02:40 ET: all 28 pins built, QA'd, scheduled and verified. Next item: next weekly run (20 Dec) counts 20-27 Dec.
+
+
+## 20-26 Dec 2026 (28 core pins, Skool destination) DONE
+Built under the no-packet fallback (0 core Skool pins were scheduled 20-26 Dec at run start; no READY ChatGPT packet used). Images in pins-public/ commit 3808aa63, all HTTP 200. Scheduled via Metricool 20 Dec 02:23-02:25 ET, status PENDING (SCHEDULED, none PUBLISHED yet). Readback with getScheduledPosts per day: 4 core Skool pins each day, all pinLink https://www.skool.com/thedigitalincomeedit/about, boards rotated, no draft. isAiGenerated true set in pinterestData; AI-photo line also in description and alt.
+Rules files opened this run (first line): WEEKLY_PINTEREST_PIN_FACTORY_BASE.md (NO-PACKET FALLBACK, 5 Nov 2026); CORE_PINTEREST_RECONCILIATION_2026-10-04.md (# Core Pinterest reconciliation, 4 October 2026); TDIE_PIN_RULES.md (PIN HEADLINE AND DESIGN STANDARD, 22 October 2026); TDIE_DESIGN_RULES.md (# TDIE Design Rules (standing)); pinterest-owner.json (owner Claude, scope CORE_PINTEREST). Rules check: all matches; search for Pretty, PLR Vault, $11/month and em dashes found none. claude/TDIE_IMAGE_GENERATION_MASTER.md not in repo; no image generation done (library photos only).
+QA notes: m28 photo is cropped at the forehead (source image); m06 photo is soft; m23 shows a garbled book spine. Accepted, not blocking.
+| Slot (ET) | Id | Board | Title | Metricool id |
+|---|---|---|---|---|
+| 2026-12-20 08:00 | m01 | Beginner Online Business Ideas | Blog Categories for Beginners: Pick Four Topics Readers Can Browse Easily | 476711039 |
+| 2026-12-20 11:00 | m02 | Faceless Content Ideas | Product Page Photos for Beginners: Three Pictures That Show Buyers What They Get | 476711057 |
+| 2026-12-20 14:00 | m03 | Passive Income Ideas for Beginners | Batch Writing Day for Beginners: Draft Five Short Posts Before Lunch | 476711073 |
+| 2026-12-20 17:00 | m04 | Faceless Digital Marketing for Beginners | Email Signup Form Copy for Beginners: Three Short Lines Readers Understand Fast | 476711080 |
+| 2026-12-21 08:00 | m05 | Beginner Online Business Ideas | Content Audit for Beginners: Sort Old Posts Into Keep, Fix and Retire Piles | 476711320 |
+| 2026-12-21 11:00 | m06 | Faceless Content Ideas | Pinterest Profile Setup for Beginners: Name, Bio, Photo and Claimed Website | 476711331 |
+| 2026-12-21 14:00 | m07 | Passive Income Ideas for Beginners | Logo Basics for Beginners: Pick One Simple Mark and Two Fonts for Your Brand | 476711352 |
+| 2026-12-21 17:00 | m08 | Faceless Digital Marketing for Beginners | Digital Product Updates for Beginners: Plan Small Fixes Buyers Will Notice | 476711366 |
+| 2026-12-22 08:00 | m09 | Beginner Online Business Ideas | Decision Log for Beginners: Write Down Why You Chose Each Business Tool | 476711391 |
+| 2026-12-22 11:00 | m10 | Faceless Content Ideas | Printable Product Ideas for Beginners: Five Pages That Solve One Small Problem | 476711408 |
+| 2026-12-22 14:00 | m11 | Passive Income Ideas for Beginners | Find Your First Business Idea: List What You Already Know in Ten Minutes | 476711431 |
+| 2026-12-22 17:00 | m12 | Faceless Digital Marketing for Beginners | Focus Timer Routine for Beginners: Four Twenty Five Minute Sessions at Home | 476711451 |
+| 2026-12-23 08:00 | m13 | Beginner Online Business Ideas | Valentine's Day Content Ideas for Beginners: Three Helpful Posts to Plan for February | 476711724 |
+| 2026-12-23 11:00 | m14 | Faceless Content Ideas | Business Receipts for Beginners: Save Everything in One Folder From Day One | 476711753 |
+| 2026-12-23 14:00 | m15 | Passive Income Ideas for Beginners | Keyword Notebook for Beginners: Collect Ten Phrases Readers Actually Search For | 476711767 |
+| 2026-12-23 17:00 | m16 | Faceless Digital Marketing for Beginners | Voice Notes for Content Ideas: Record While You Walk and Write the Draft Later | 476711793 |
+| 2026-12-24 08:00 | m17 | Beginner Online Business Ideas | Mini Course Plan for Beginners: Four Short Lessons That Lead to One Clear Result | 476711819 |
+| 2026-12-24 11:00 | m18 | Faceless Content Ideas | Link Tracking Basics for Beginners: Tag Links So You Know Which Pin Brought Readers | 476711839 |
+| 2026-12-24 14:00 | m19 | Passive Income Ideas for Beginners | Plan Time Off From Your Business: Schedule Your Posts Before You Rest | 476711865 |
+| 2026-12-24 17:00 | m20 | Faceless Digital Marketing for Beginners | Digital Declutter for Business Owners: Clear Your Downloads Folder Every Week | 476711895 |
+| 2026-12-25 08:00 | m21 | Beginner Online Business Ideas | Pinterest Board Cleanup for Beginners: Archive, Rename or Merge Quiet Boards | 476712176 |
+| 2026-12-25 11:00 | m22 | Faceless Content Ideas | Content Goals for Beginners: Aim for Helpful Posts Instead of Perfect Posts | 476712204 |
+| 2026-12-25 14:00 | m23 | Passive Income Ideas for Beginners | Say No Kindly to Custom Requests: A Short Reply You Can Reuse in Your Business | 476712244 |
+| 2026-12-25 17:00 | m24 | Faceless Digital Marketing for Beginners | Find Your First Readers: Five Places to Share Your New Work Honestly Online | 476712271 |
+| 2026-12-26 08:00 | m25 | Beginner Online Business Ideas | Soft Launch for a Digital Product: Share With Ten People Before Everyone Else | 476712285 |
+| 2026-12-26 11:00 | m26 | Faceless Content Ideas | Case Study Posts for Beginners: Share One Small Win and What You Learned From It | 476712304 |
+| 2026-12-26 14:00 | m27 | Passive Income Ideas for Beginners | 2027 Business Planning for Beginners: Pick Three Projects for the First Quarter | 476712325 |
+| 2026-12-26 17:00 | m28 | Faceless Digital Marketing for Beginners | Content Series for Beginners: Turn One Topic Into a Five Day Series Readers Follow | 476712337 |
+
+CHECKPOINT 20 Dec ~02:30 ET: all 28 pins built, QA'd, scheduled and verified. Next item: next weekly run (27 Dec) counts 27 Dec-2 Jan.
