@@ -384,3 +384,36 @@ QA notes: m28 photo is cropped at the forehead (source image); m06 photo is soft
 | 2026-12-26 17:00 | m28 | Faceless Digital Marketing for Beginners | Content Series for Beginners: Turn One Topic Into a Five Day Series Readers Follow | 476712337 |
 
 CHECKPOINT 20 Dec ~02:30 ET: all 28 pins built, QA'd, scheduled and verified. Next item: next weekly run (27 Dec) counts 27 Dec-2 Jan.
+
+Batch 27 Dec 2026 to 2 Jan 2027 (scheduled via Metricool createScheduledPost; SCHEDULED, not published)
+
+| 2026-12-27 08:00 | n01 | Beginner Online Business Ideas | Weekly Business Review for Beginners: A Twenty Minute Sunday Check In You Can Repeat | 487827003 |
+| 2026-12-27 11:00 | n02 | Faceless Content Ideas | Three Email Welcome Series for Beginners: Plan Hello, Best Tip and One Next Step | 487827030 |
+| 2026-12-27 14:00 | n03 | Passive Income Ideas for Beginners | How to Write Pinterest Pin Titles That Answer a Real Search: Phrase First, Result Second | 487827051 |
+| 2026-12-27 17:00 | n04 | Faceless Digital Marketing for Beginners | Start Here Post for a Skool Community: Four Short Lines That Help New Members Begin | 487827079 |
+| 2026-12-28 08:00 | n05 | Beginner Online Business Ideas | Content Pillars for Beginners: Pick Three Topics So You Always Know What to Post Next | 487827097 |
+| 2026-12-28 11:00 | n06 | Faceless Content Ideas | Email Subject Line Tips for Beginners: Short, Clear and Honest Lines Readers Open | 487827122 |
+| 2026-12-28 14:00 | n07 | Passive Income Ideas for Beginners | Plan Spring Pins in January: Five Topic Ideas Beginners Can Schedule Early | 487827139 |
+| 2026-12-28 17:00 | n08 | Faceless Digital Marketing for Beginners | Product Page FAQ for Beginners: Four Questions to Answer Before Buyers Have to Ask | 487828242 |
+| 2026-12-29 08:00 | n09 | Beginner Online Business Ideas | Pinterest Analytics for Beginners: Check Three Numbers Weekly and Skip the Rest | 487828263 |
+| 2026-12-29 11:00 | n10 | Faceless Content Ideas | Affiliate Disclosure for Beginners: Tell Readers Plainly When a Link May Pay You | 487828288 |
+| 2026-12-29 14:00 | n11 | Passive Income Ideas for Beginners | How to Write an AI Brief for Beginners: Goal, Reader and Facts for a Useful Draft | 487828311 |
+| 2026-12-29 17:00 | n12 | Faceless Digital Marketing for Beginners | Small Digital Product Launch Checklist: Four Steps to Share Your First Product Calmly | 487828343 |
+| 2026-12-30 08:00 | n13 | Beginner Online Business Ideas | Simple Sales Log for Beginners: Four Columns to Track Every Order From Day One | 487828367 |
+| 2026-12-30 11:00 | n14 | Faceless Content Ideas | Pinterest Board Descriptions for Beginners: Lead With the Topic and Say Who It Helps | 487828388 |
+| 2026-12-30 14:00 | n15 | Passive Income Ideas for Beginners | January Content Calendar for Beginners: Plan Four Weeks of Topics in Thirty Minutes | 487828785 |
+| 2026-12-30 17:00 | n16 | Faceless Digital Marketing for Beginners | Small Business Habit Tracker for Beginners: Five Easy Daily Actions on One Simple Page | 487828810 |
+| 2026-12-31 08:00 | n17 | Beginner Online Business Ideas | Year End Business Wrap Up for Beginners: Four Gentle Steps Before You Start Fresh | 487828834 |
+| 2026-12-31 11:00 | n18 | Faceless Content Ideas | Free Lead Magnet Outline for Beginners: A One Page Guide in Three Easy Sections | 487828867 |
+| 2026-12-31 14:00 | n19 | Passive Income Ideas for Beginners | How to Fact Check an AI Draft: Verify Every Claim Before You Publish It Anywhere | 487828904 |
+| 2026-12-31 17:00 | n20 | Faceless Digital Marketing for Beginners | First Thirty Days of an Online Business: A Four Week Plan for Complete Beginners | 487828931 |
+| 2027-01-01 08:00 | n21 | Beginner Online Business Ideas | Fresh Start Desk Reset for Business Owners: Clear, Keep, List and Open One New Page | 487828964 |
+| 2027-01-01 11:00 | n22 | Faceless Content Ideas | Small Wins List for Business Beginners: Write What You Finished So Progress Shows | 487829300 |
+| 2027-01-01 14:00 | n23 | Passive Income Ideas for Beginners | Product Folder System for Beginners: Four Folders to Keep Every Digital Product Tidy | 487829327 |
+| 2027-01-01 17:00 | n24 | Faceless Digital Marketing for Beginners | First Week Back Plan for Online Business Owners: Five Simple Days to Start the Year | 487829363 |
+| 2027-01-02 08:00 | n25 | Beginner Online Business Ideas | Email Preview Text Tips for Beginners: A Short Second Line That Gets More Opens | 487829395 |
+| 2027-01-02 11:00 | n26 | Faceless Content Ideas | Refresh Old Pinterest Pins: Give Your Best Ideas a New Title and Photo and Post Again | 487829433 |
+| 2027-01-02 14:00 | n27 | Passive Income Ideas for Beginners | Pinterest Keyword Research for Beginners: Use Search Bar Suggestions to Find Phrases | 487829454 |
+| 2027-01-02 17:00 | n28 | Faceless Digital Marketing for Beginners | Automate One Repeating Task for Beginners: Pick the Most Boring Job and Simplify It | 487829485 |
+
+CHECKPOINT 27 Dec ~02:30 ET: all 28 pins built, QA'd and scheduled. Readback: create responses checked for all 28; getScheduledPosts day checks for 28 Dec and 29 Dec show exactly 4 core Skool pins each, no duplicates. Next item: next weekly run (3 Jan) counts 3-9 Jan.
