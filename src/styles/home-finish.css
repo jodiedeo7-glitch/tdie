@@ -1,8 +1,8 @@
 /* Reference-led finishing pass. Keep the approved hero, notebook and review artwork. */
 .home-v9{--paper-shadow:0 4px 2px #9b4b6e08,0 20px 32px -26px #75284470}
 .home-v9 :is(.home-paths,.home-more,.home-course-zone){position:relative;isolation:isolate;color:#1A1417}
-.home-v9 :is(.home-paths,.home-more,.home-course-zone) h2{font:400 clamp(28px,2.5vw,34px)/1.2 Gloock,Georgia,serif;text-wrap:balance}
-.home-v9 :is(.home-paths,.home-more,.home-course-zone) h3{font:400 21px/1.25 Gloock,Georgia,serif;text-wrap:balance}
+.home-v9 :is(.home-paths,.home-more,.home-course-zone) h2{font:400 clamp(28px,2.5vw,34px)/1.2 Gilda,Georgia,serif;text-wrap:balance}
+.home-v9 :is(.home-paths,.home-more,.home-course-zone) h3{font:400 21px/1.25 Gilda,Georgia,serif;text-wrap:balance}
 .home-v9 :is(.home-paths,.home-more,.home-course-zone) em{color:#D62E73;font-style:normal}
 .home-v9 :is(.home-paths,.home-more) p{font-size:16px;line-height:1.6}
 .home-v9 .home-kicker{font-size:11px;letter-spacing:.09em;text-transform:uppercase;padding:8px 12px;margin-bottom:15px}
@@ -16,12 +16,12 @@
 .home-path:nth-child(2){transform:rotate(.7deg);background:#fffafd;border-top:5px solid #D9CFE8;padding-top:21px}
 .home-path:nth-child(3){transform:rotate(-.4deg);border-radius:20px 4px 4px 4px}
 .home-path::before{content:"";position:absolute;top:-8px;right:24px;width:58px;height:15px;background:url(/images/brand/silver-glitter-tile.webp) center/200px;transform:rotate(4deg);opacity:.85}
-.home-path-number{align-self:end;font:400 28px/1 Gloock,serif;color:#E9C2D4;margin-bottom:10px}
-.home-path-label{display:block;font:600 11px/1.4 Jost,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#B8245F;margin-bottom:9px}
+.home-path-number{align-self:end;font:400 28px/1 Gilda,serif;color:#E9C2D4;margin-bottom:10px}
+.home-path-label{display:block;font:600 11px/1.4 Poppins,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#B8245F;margin-bottom:9px}
 .home-path h3{margin:0 0 12px;max-width:16ch}
 .home-path p{margin:0 0 16px;flex:1}
 .home-path-note{display:block;font-size:12px;font-weight:500;padding:7px 0 13px;color:#6B4255}
-.home-path-link{display:flex;align-items:center;justify-content:space-between;gap:14px;align-self:stretch;min-height:48px;border-top:1px solid #EAC6D7;text-decoration:none;font:600 14px/1.4 Jost,sans-serif;color:#94204F}
+.home-path-link{display:flex;align-items:center;justify-content:space-between;gap:14px;align-self:stretch;min-height:48px;border-top:1px solid #EAC6D7;text-decoration:none;font:600 14px/1.4 Poppins,sans-serif;color:#94204F}
 .home-path-link>span{font-size:23px;font-weight:400;color:#D62E73}
 .home-path-link:hover{text-decoration:underline;text-underline-offset:4px}
 .home-path-help{margin-top:26px!important;font-size:14px!important;line-height:1.7!important;max-width:900px}

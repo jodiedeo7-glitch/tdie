@@ -13,8 +13,8 @@
   h.style.cssText='position:absolute;right:-18px;top:-18px;width:34px;height:34px;border-radius:50%;background:#D62E73;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.35);cursor:nwse-resize;z-index:20;touch-action:none';
   pol.appendChild(h);
   var panel=document.createElement('div');
-  panel.style.cssText='position:fixed;left:50%;top:14px;transform:translateX(-50%);z-index:99999;background:#fff;border:2px solid #D62E73;border-radius:16px;padding:14px 18px;font:500 15px/1.4 Jost,sans-serif;color:#1A1417;box-shadow:0 18px 40px rgba(90,0,40,.35);display:flex;gap:14px;align-items:center;max-width:94vw;flex-wrap:wrap';
-  panel.innerHTML='<b style="color:#D62E73">Arrange mode</b><span>Drag the promo to move it. Drag the pink dot (top corner) to resize.</span><span id="arr-val" style="font-weight:700"></span><button id="arr-copy" style="font:700 14px Jost,sans-serif;padding:10px 16px;border-radius:12px;border:1.5px solid #D62E73;background:#fff;color:#D62E73;cursor:pointer">Copy position</button>';
+  panel.style.cssText='position:fixed;left:50%;top:14px;transform:translateX(-50%);z-index:99999;background:#fff;border:2px solid #D62E73;border-radius:16px;padding:14px 18px;font:500 15px/1.4 Poppins,sans-serif;color:#1A1417;box-shadow:0 18px 40px rgba(90,0,40,.35);display:flex;gap:14px;align-items:center;max-width:94vw;flex-wrap:wrap';
+  panel.innerHTML='<b style="color:#D62E73">Arrange mode</b><span>Drag the promo to move it. Drag the pink dot (top corner) to resize.</span><span id="arr-val" style="font-weight:700"></span><button id="arr-copy" style="font:700 14px Poppins,sans-serif;padding:10px 16px;border-radius:12px;border:1.5px solid #D62E73;background:#fff;color:#D62E73;cursor:pointer">Copy position</button>';
   document.body.appendChild(panel);
   var val=panel.querySelector('#arr-val');
   function rect(){var hr=hero.getBoundingClientRect(),pr=pol.getBoundingClientRect();return {hr:hr,pr:pr}}
