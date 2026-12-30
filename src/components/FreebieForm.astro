@@ -147,14 +147,14 @@ const privacyLead = privacy === undefined ? (subSaysUnsubscribe ? "" : "No spam.
 
 <style>
   .fc-sink{position:absolute;width:0;height:0;border:0;visibility:hidden}
-  .fc-done{font-family:Gloock,serif;font-size:22px;line-height:1.35;color:var(--pink);margin-top:6px}
+  .fc-done{font-family:Gilda,serif;font-size:22px;line-height:1.35;color:var(--pink);margin-top:6px}
   .fc-done:focus{outline:none}
-  .fc-done-link{display:inline-block;margin-top:10px;font-family:Jost,sans-serif;font-size:17px;font-weight:600;color:var(--pink);text-decoration:underline;text-underline-offset:4px}
+  .fc-done-link{display:inline-block;margin-top:10px;font-family:Poppins,sans-serif;font-size:17px;font-weight:600;color:var(--pink);text-decoration:underline;text-underline-offset:4px}
   .fc-done:focus-visible{outline:2px solid var(--pink);outline-offset:4px}
-  .fc-row[hidden].fc-sub[hidden].fc-privacy[hidden]{display:none}
+  .fc-row[hidden],.fc-sub[hidden],.fc-privacy[hidden]{display:none}
   .freebie-capture {
     background: var(--white);
-    border: 1px solid rgba(43,22,27.13);
+    border: 1px solid rgba(43,22,27,.13);
     border-top: 2px solid var(--pink);
     border-radius:2px;
     padding: 32px;
@@ -162,7 +162,7 @@ const privacyLead = privacy === undefined ? (subSaysUnsubscribe ? "" : "No spam.
   }
   .fc-h {
     font-weight: 400;
-    font-family: Gloock, serif;
+    font-family: Gilda, serif;
     font-size: 24px;
     margin: 0 0 6px 0;
     color: var(--choc);
@@ -216,7 +216,7 @@ const privacyLead = privacy === undefined ? (subSaysUnsubscribe ? "" : "No spam.
 </style>
 
 <!-- Floors, not styles: zero-specificity (:where) so every page that restyles
-     the form (.letter-body.rs-body.nw-form.news-form...) still wins. -->
+     the form (.letter-body, .rs-body, .nw-form, .news-form...) still wins. -->
 <style is:global>
   :where(.freebie-capture .fc-row) input,:where(.freebie-capture .fc-row) button{min-height:48px}
   @media (max-width:480px){:where(.freebie-capture .fc-row) button{flex:1 1 100%}}

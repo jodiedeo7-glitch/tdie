@@ -13,7 +13,9 @@ import { FOOTER, SOCIAL } from "../data/site.js";
 .tcx-touch{text-align:center;padding:70px 20px 60px;background:radial-gradient(700px 360px at 8% 10%,#ffe6f1 0,rgba(255,230,241,0) 70%),radial-gradient(700px 360px at 92% 90%,#ffe6f1 0,rgba(255,230,241,0) 70%),#fff;border-top:2px dashed rgba(214,46,115,.5)}
 .tcx-touch h2{margin:0;font:400 32px/1.2 Gilda,serif;letter-spacing:.3em;text-transform:uppercase;color:#1A1417}
 .tcx-touch h2 span{display:block;font:400 70px/1.1 Allison,cursive;letter-spacing:0;text-transform:none;color:#D62E73}
+.tcx-touch.tcx-touch :is(h2,p){max-width:none!important;width:auto!important;margin-left:auto!important;margin-right:auto!important;text-align:center!important}
 .tcx-touch p{margin:12px 0 0}
+@media (max-width:400px){.tcx-touch.tcx-touch{padding-inline:10px}.tcx-touch.tcx-touch a{font-size:clamp(13px,4.1vw,16px)!important;white-space:nowrap}}
 .tcx-touch a{color:#D62E73}
 .tcx-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;max-width:900px;margin:0 auto;padding:40px 24px 10px}
 .tcx-cols h4{margin:0 0 12px;font:600 12px Montserrat,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#D62E73}
