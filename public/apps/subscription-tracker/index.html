@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subscription &amp; Password Tracker</title>
+<meta name="description" content="Track every subscription, see your monthly total, set cancel reminders and keep login notes locked on your own device.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:'DM Serif Display';src:url('fonts/DMSerifDisplay-Regular.ttf') format('truetype');font-display:swap}
+@font-face{font-family:'DM Sans';font-weight:400;src:url('fonts/DMSans-400.ttf') format('truetype');font-display:swap}
+@font-face{font-family:'DM Sans';font-weight:500;src:url('fonts/DMSans-500.ttf') format('truetype');font-display:swap}
+@font-face{font-family:'DM Sans';font-weight:700;src:url('fonts/DMSans-700.ttf') format('truetype');font-display:swap}
+:root{--noir:#0E0D0C;--noir2:#17150F;--noir3:#211E16;--gold:#C9A45C;--gold2:#E6CF97;--ivory:#F4EBDD;--muted:#B9AE9B;--line:rgba(201,164,92,.35);--red:#E7836F;--green:#9FC79A}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:'DM Sans',system-ui,sans-serif;color:var(--ivory);background:var(--noir);background-image:radial-gradient(ellipse at top,rgba(201,164,92,.14),transparent 60%);min-height:100vh;line-height:1.45}
+a{color:var(--gold2)}
+header{text-align:center;padding:44px 16px 26px;border-bottom:1px solid var(--line)}
+.kick{letter-spacing:.32em;font-weight:700;font-size:11px;text-transform:uppercase;color:var(--gold)}
+h1{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(34px,7vw,56px);margin:10px 0 8px;line-height:1.05}
+h1 em{font-style:normal;color:var(--gold2)}
+header p{margin:0 auto;max-width:560px;color:var(--muted);font-size:16px}
+nav.tabs{display:flex;justify-content:center;gap:10px;margin:22px 0 0;flex-wrap:wrap}
+nav.tabs button{min-width:170px}
+nav.tabs button[aria-selected=true]{background:var(--gold);color:var(--noir);border-color:var(--gold)}
+main{max-width:1000px;margin:0 auto;padding:30px 16px 60px}
+.card{background:var(--noir2);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:22px}
+h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:28px;margin:0 0 14px}
+h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:20px;margin:0 0 10px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.stat{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--noir3)}
+.stat b{display:block;font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(20px,6vw,30px);overflow-wrap:anywhere;color:var(--gold2);line-height:1.1}
+.stat span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+form.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end}
+label{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;flex-direction:column;gap:6px}
+input,select,textarea{font:inherit;font-size:16px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--noir);color:var(--ivory);text-transform:none;letter-spacing:0;font-weight:400;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+textarea{min-height:70px;resize:vertical}
+input,select{height:46px}
+input[type=date]{-webkit-appearance:none;appearance:none;display:block}
+button{font:inherit;font-weight:700;font-size:15px;cursor:pointer;border:1px solid var(--gold);border-radius:999px;padding:11px 20px;background:var(--ivory);color:var(--noir);min-height:46px}
+button:hover{background:#fff}
+button.ghost{background:transparent;color:var(--ivory)}
+button.ghost:hover{background:rgba(201,164,92,.12)}
+button.small{padding:6px 12px;font-size:13px;min-height:34px}
+button.link{background:none;border:none;color:var(--gold2);text-decoration:underline;padding:4px 6px;min-height:0;font-weight:500}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.tablewrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}
+th{text-align:left;font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:8px 6px;border-bottom:1px solid var(--line);color:var(--gold)}
+td{padding:10px 6px;border-bottom:1px solid rgba(201,164,92,.15);vertical-align:middle}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.pill{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px;border:1px solid var(--line);white-space:nowrap}
+.pill.cancel{color:var(--red);border-color:var(--red)}
+.pill.cancelled{color:var(--muted);border-color:var(--muted)}
+tr.done td{opacity:.6}
+.pill.keep{color:var(--green);border-color:rgba(159,199,154,.6)}
+.soon{color:var(--gold2);font-weight:700}
+.overdue{color:var(--red);font-weight:700}
+.empty{text-align:center;padding:24px 10px;color:var(--muted)}
+.remind{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px;background:var(--noir3)}
+.remind b{font-weight:700}
+.note{font-size:13px;color:var(--muted)}
+.lock{max-width:520px;margin:0 auto;text-align:center}
+.vitem{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px;background:var(--noir3)}
+.vhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:center}
+.vrow{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:8px;align-items:center;margin-top:8px;font-size:15px}
+.vrow span.k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+.warn{border:1px solid var(--red);color:var(--ivory);border-radius:12px;padding:12px 14px;font-size:14px;background:rgba(231,131,111,.08)}
+.gen{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+footer{text-align:center;font-size:13px;color:var(--muted);padding:10px 16px 40px}
+.hidden{display:none!important}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ivory);color:var(--noir);border:1px solid var(--gold);padding:10px 18px;border-radius:999px;font-weight:700;opacity:0;transition:opacity .25s;pointer-events:none;z-index:9}
+#toast.show{opacity:1}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}form.grid{grid-template-columns:minmax(0,1fr)}.vrow{grid-template-columns:minmax(0,1fr) auto}.vrow span.k{grid-column:1/-1}nav.tabs button{min-width:0;flex:1}
+ table{min-width:0}thead{display:none}tbody tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 14px;padding:14px 0;border-bottom:1px solid rgba(201,164,92,.25)}td{border:none;padding:0}td:first-child,td:last-child{grid-column:1/-1}td[data-label]::before{content:attr(data-label);display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--gold)}td.empty{grid-column:1/-1}}
+@media print{body{background:#fff;color:#000}header,nav,.no-print,#vault,footer{display:none!important}.card{border:1px solid #999;background:#fff}.stat{background:#fff;border-color:#999}.stat b,th{color:#000}td{border-color:#ccc}table{min-width:0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="kick">Subscription &amp; Password Tracker</div>
+  <h1>Know where every <em>dollar</em> goes</h1>
+  <p>Every subscription in one place, your real monthly total, cancel reminders before the next charge, and login notes locked on this device.</p>
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button id="tab-subs" role="tab" aria-selected="true" aria-controls="subs">Subscriptions</button>
+    <button id="tab-vault" role="tab" aria-selected="false" aria-controls="vault" tabindex="-1" class="ghost">Password notes</button>
+  </nav>
+</header>
+
+<main>
+<section id="subs" role="tabpanel" aria-labelledby="tab-subs">
+  <div class="card">
+    <div class="stats">
+      <div class="stat"><span>Per month</span><b id="sMonth">$0</b></div>
+      <div class="stat"><span>Per year</span><b id="sYear">$0</b></div>
+      <div class="stat"><span>Active</span><b id="sCount">0</b></div>
+      <div class="stat"><span>Saved by canceling</span><b id="sSaved">$0</b></div>
+    </div>
+    <p class="note" id="exampleNote" style="margin:14px 0 0">These are example subscriptions so you can see how it works. <button class="link" id="clearExamples">Clear the examples</button> and add your own.</p>
+  </div>
+
+  <div class="card">
+    <h2>Cancel reminders</h2>
+    <div id="reminders"></div>
+  </div>
+
+  <div class="card no-print">
+    <h2 id="formTitle">Add a subscription</h2>
+    <form class="grid" id="subForm" autocomplete="off">
+      <label>Name<input id="fName" required maxlength="60" placeholder="Netflix"></label>
+      <label>Price<input id="fPrice" type="number" min="0" step="0.01" required placeholder="15.49" inputmode="decimal"></label>
+      <label>Billed<select id="fCycle"><option value="1">Monthly</option><option value="12">Yearly</option><option value="3">Every 3 months</option><option value="0.25">Weekly</option></select></label>
+      <label>Next charge<input id="fDate" type="date" required></label>
+      <label>Category<select id="fCat"><option>Streaming</option><option>Music</option><option>Shopping</option><option>Software</option><option>Business</option><option>Health</option><option>News</option><option>Kids</option><option>Other</option></select></label>
+      <label>Payment method<input id="fPay" maxlength="40" placeholder="Visa ending 1234"></label>
+      <label>Plan<select id="fStatus"><option value="keep">Keep it</option><option value="cancel">Plan to cancel</option><option value="cancelled">Already canceled</option></select></label>
+      <label>Cancel by<input id="fCancel" type="date"></label>
+      <label>Cancel link or steps<input id="fHow" maxlength="200" placeholder="Account, then Membership"></label>
+    </form>
+    <div class="actions"><button id="saveSub">Add subscription</button><button class="ghost hidden" id="cancelEdit">Stop editing</button></div>
+  </div>
+
+  <div class="card">
+    <h2>All subscriptions</h2>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Name</th><th>Price</th><th>Per month</th><th>Next charge</th><th>Plan</th><th class="no-print"></th></tr></thead>
+      <tbody id="subRows"></tbody>
+    </table></div>
+    <div class="actions no-print">
+      <button class="ghost" id="printBtn">Print the list</button>
+      <button class="ghost" id="exportBtn">Download a backup</button>
+      <label class="ghost" style="flex-direction:row;align-items:center"><button class="ghost" id="importBtn" type="button">Restore a backup</button><input type="file" id="importFile" accept="application/json" class="hidden"></label>
+    </div>
+  </div>
+</section>
+
+<section id="vault" role="tabpanel" aria-labelledby="tab-vault" class="hidden">
+  <div class="card" id="vaultSetup">
+    <div class="lock">
+      <h2>Lock your password notes</h2>
+      <p class="note">Choose a master passphrase. Your notes are scrambled with it before they are saved, and they never leave this device. Nobody can open them without it, including you, so write it down somewhere safe.</p>
+      <label style="text-align:left;margin-top:14px">Master passphrase<input type="password" id="newPass" minlength="8" autocomplete="new-password" placeholder="At least 8 characters"></label>
+      <label style="text-align:left;margin-top:10px">Type it again<input type="password" id="newPass2" autocomplete="new-password"></label>
+      <div class="actions" style="justify-content:center"><button id="createVault">Create my locked notes</button></div>
+    </div>
+  </div>
+
+  <div class="card hidden" id="vaultLocked">
+    <div class="lock">
+      <h2>Your notes are locked</h2>
+      <label style="text-align:left">Master passphrase<input type="password" id="unlockPass" autocomplete="current-password"></label>
+      <p class="warn hidden" id="unlockErr">That passphrase did not open your notes. Check caps lock and try again.</p>
+      <div class="actions" style="justify-content:center"><button id="unlockBtn">Unlock</button></div>
+      <p class="note" style="margin-top:18px">Forgot it? The notes cannot be recovered. <button class="link" id="resetVault">Erase the notes and start over</button></p>
+    </div>
+  </div>
+
+  <div class="hidden" id="vaultOpen">
+    <div class="card">
+      <div class="vhead"><h2 style="margin:0">Password notes</h2><button class="ghost small" id="lockBtn">Lock now</button></div>
+      <p class="note">Saved scrambled in this browser only. Locks itself after 5 minutes without a click. Use a different master passphrase from any account password.</p>
+    </div>
+    <div class="card">
+      <h3 id="vFormTitle">Add a login</h3>
+      <form class="grid" id="vForm" autocomplete="off">
+        <label>Site or app<input id="vSite" maxlength="80" required placeholder="Netflix"></label>
+        <label>Username or email<input id="vUser" maxlength="120" autocomplete="off"></label>
+        <label>Password<input id="vPass" maxlength="200" autocomplete="off" type="password"></label>
+        <label style="grid-column:1/-1">Notes<textarea id="vNote" maxlength="1000" placeholder="Security question hint, family member who uses it, renewal email"></textarea></label>
+      </form>
+      <div class="gen" style="margin-top:12px"><button class="ghost small" id="genBtn" type="button">Make a strong password</button><button class="ghost small" id="showNew" type="button">Show</button></div>
+      <div class="actions"><button id="vSave">Save login</button><button class="ghost hidden" id="vCancel">Stop editing</button></div>
+    </div>
+    <div class="card"><input id="vSearch" placeholder="Search your logins" aria-label="Search your logins"><div id="vList" style="margin-top:14px"></div></div>
+  </div>
+</section>
+</main>
+<footer>Everything you enter stays in this browser on this device. Nothing is sent anywhere.</footer>
+<div id="toast" role="status"></div>
+
+<script>
+(function(){
+'use strict';
+const $=id=>document.getElementById(id);
+const KEY='tdie-subs-v1', VKEY='tdie-vault-v1';
+const money=n=>'$'+(Math.round(n*100)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const moneyShort=n=>'$'+Math.round(n).toLocaleString('en-US');
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d;};
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const parse=s=>{if(!s)return null;const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d);};
+const daysUntil=s=>Math.round((parse(s)-today())/864e5);
+const pretty=s=>s?parse(s).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):'';
+function toast(t){const el=$('toast');el.textContent=t;el.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('show'),1800);}
+function el(tag,attrs,...kids){const e=document.createElement(tag);for(const k in (attrs||{})){if(k==='class')e.className=attrs[k];else if(k.startsWith('on'))e.addEventListener(k.slice(2),attrs[k]);else e.setAttribute(k,attrs[k]);}for(const c of kids){if(c==null)continue;e.append(c.nodeType?c:document.createTextNode(String(c)));}return e;}
+function addMonths(d,m,day){if(m<1){const n=new Date(d);n.setDate(n.getDate()+7);return n;}const n=new Date(d.getFullYear(),d.getMonth()+m,1);const last=new Date(n.getFullYear(),n.getMonth()+1,0).getDate();n.setDate(Math.min(day||d.getDate(),last));return n;}
+const dayBefore=s=>{const d=parse(s);d.setDate(d.getDate()-1);return iso(d);};
+
+/* ---------- subscriptions ---------- */
+function examples(){const t=today();const plus=n=>{const d=new Date(t);d.setDate(d.getDate()+n);return iso(d);};
+ return [
+  {id:1,name:'Streaming service',price:15.49,cycle:1,date:plus(4),cat:'Streaming',pay:'Visa ending 1234',status:'keep',cancelBy:'',how:''},
+  {id:2,name:'Music app',price:10.99,cycle:1,date:plus(12),cat:'Music',pay:'Visa ending 1234',status:'keep',cancelBy:'',how:''},
+  {id:3,name:'Free trial: photo editor',price:12.99,cycle:1,date:plus(6),cat:'Software',pay:'Card ending 9876',status:'cancel',cancelBy:plus(5),how:'Settings, then Billing, then Cancel plan'},
+  {id:4,name:'Online store membership',price:139,cycle:12,date:plus(80),cat:'Shopping',pay:'Card ending 9876',status:'keep',cancelBy:'',how:''},
+  {id:5,name:'Meal kit',price:69.99,cycle:0.25,date:plus(2),cat:'Health',pay:'Visa ending 1234',status:'cancel',cancelBy:plus(1),how:'Account, then Plan settings, then Skip or cancel'},
+  {id:6,name:'Fitness app',price:14.99,cycle:1,date:plus(18),cat:'Health',pay:'Visa ending 1234',status:'cancelled',cancelledOn:plus(-3),cancelBy:'',how:''}
+ ];}
+let state;
+try{state=JSON.parse(localStorage.getItem(KEY));}catch(e){state=null;}
+if(!state||!Array.isArray(state.subs)){state={subs:examples(),examples:true,nextId:7};}
+let editing=null;
+function save(){localStorage.setItem(KEY,JSON.stringify(state));}
+function perMonth(s){return s.cycle===0.25?s.price*52/12:s.price/s.cycle;}
+function rollDates(){let changed=false;for(const s of state.subs){if(!s.date||s.status==='cancelled')continue;if(!s.day)s.day=parse(s.date).getDate();let d=parse(s.date),moved=false;let guard=0;while(d<today()&&guard++<400){d=addMonths(d,s.cycle,s.day);moved=true;}if(moved){s.date=iso(d);changed=true;}}if(changed)save();}
+function render(){
+ rollDates();
+ const active=state.subs.filter(s=>s.status!=='cancelled');
+ const cancelled=state.subs.filter(s=>s.status==='cancelled');
+ const m=active.reduce((a,s)=>a+perMonth(s),0);
+ $('sMonth').textContent=money(m);$('sYear').textContent=moneyShort(m*12);$('sCount').textContent=active.length;
+ $('sSaved').textContent=moneyShort(cancelled.reduce((a,s)=>a+perMonth(s),0)*12)+'/yr';
+ $('exampleNote').classList.toggle('hidden',!state.examples);
+ // reminders
+ const r=$('reminders');r.replaceChildren();
+ const due=state.subs.filter(s=>s.status==='cancel').sort((a,b)=>(a.cancelBy||a.date).localeCompare(b.cancelBy||b.date));
+ const upcoming=active.filter(s=>s.status==='keep'&&daysUntil(s.date)<=7).sort((a,b)=>a.date.localeCompare(b.date));
+ if(!due.length&&!upcoming.length){r.append(el('p',{class:'empty'},'Nothing to cancel and no charges in the next 7 days. Nice.'));}
+ for(const s of due){const when=s.cancelBy||s.date;const d=daysUntil(when);
+  const label=d<0?`${-d} day${d===-1?'':'s'} late`:d===0?'today':`in ${d} day${d===1?'':'s'}`;
+  r.append(el('div',{class:'remind'},el('div',null,el('b',null,'Cancel '+s.name+' by '+parse(when).toLocaleDateString('en-US',{month:'short',day:'numeric'})),' ',el('span',{class:d<=2?'overdue':'soon'},'('+label+')'),el('div',{class:'note'},`Next charge ${money(s.price)} on ${pretty(s.date)}${s.how?'. How: '+s.how:''}`)),
+   el('div',{class:'actions',style:'margin:0'},el('button',{class:'ghost small',onclick:()=>ics(s)},'Add to my calendar'),el('button',{class:'small',onclick:()=>{if(confirm('Mark '+s.name+' as canceled? Only do this once the company confirms it.')){s.status='cancelled';s.cancelledOn=iso(today());state.examples=false;save();render();toast('Canceled. Money saved!');}}},'I canceled it'))));}
+ for(const s of upcoming){const d=daysUntil(s.date);
+  r.append(el('div',{class:'remind'},el('div',null,el('b',null,s.name+' renews'),' ',el('span',{class:'soon'},d===0?'today':`in ${d} day${d===1?'':'s'}`),el('div',{class:'note'},`${money(s.price)} on ${pretty(s.date)} with ${s.pay||'your saved card'}`)),el('button',{class:'ghost small',onclick:()=>{s.status='cancel';s.cancelBy=dayBefore(s.date);state.examples=false;save();render();}},'Plan to cancel')));}
+ // table
+ const tb=$('subRows');tb.replaceChildren();
+ const list=[...state.subs].sort((a,b)=>((a.status==='cancelled')-(b.status==='cancelled'))||a.date.localeCompare(b.date));
+ if(!list.length){tb.append(el('tr',null,el('td',{colspan:6,class:'empty'},'No subscriptions yet. Add your first one above.')));}
+ for(const s of list){const d=daysUntil(s.date);
+  const done=s.status==='cancelled';
+  tb.append(el('tr',done?{class:'done'}:null,
+   el('td',null,el('b',null,s.name),el('div',{class:'note'},[s.cat,s.pay].filter(Boolean).join(' · '))),
+   el('td',{class:'num','data-label':'Price'},money(s.price)+' ',el('span',{class:'note'},{1:'/mo',12:'/yr',3:'/3 mo',0.25:'/wk'}[s.cycle])),
+   el('td',{class:'num','data-label':'Per month'},money(perMonth(s))),
+   el('td',{class:'num','data-label':done?'Canceled':'Next charge'},done?pretty(s.cancelledOn||''):pretty(s.date),!done&&d<=7?el('div',{class:'soon note'},d===0?'today':`in ${d} day${d===1?'':'s'}`):null),
+   el('td',{'data-label':'Plan'},el('span',{class:'pill '+s.status},{keep:'Keep',cancel:'Cancel',cancelled:'Canceled'}[s.status]||'Keep')),
+   el('td',{class:'no-print',style:'white-space:nowrap'},el('button',{class:'link',onclick:()=>startEdit(s)},'Edit'),el('button',{class:'link',onclick:()=>{if(confirm('Delete '+s.name+'?')){state.subs=state.subs.filter(x=>x.id!==s.id);state.examples=false;save();render();}}},'Delete'))));}
+}
+function readForm(){const name=$('fName').value.trim(),price=parseFloat($('fPrice').value),date=$('fDate').value;
+ if(!name||isNaN(price)||price<0||!date){toast('Add a name, a price and the next charge date');return null;}
+ return {name,price,cycle:parseFloat($('fCycle').value),date,day:parse(date).getDate(),cat:$('fCat').value,pay:$('fPay').value.trim(),status:$('fStatus').value,cancelBy:$('fCancel').value,how:$('fHow').value.trim()};}
+function clearForm(){$('subForm').reset();editing=null;$('saveSub').textContent='Add subscription';$('formTitle').textContent='Add a subscription';$('cancelEdit').classList.add('hidden');}
+function startEdit(s){editing=s.id;$('fName').value=s.name;$('fPrice').value=s.price;$('fCycle').value=String(s.cycle);$('fDate').value=s.date;$('fCat').value=s.cat;$('fPay').value=s.pay;$('fStatus').value=s.status;$('fCancel').value=s.cancelBy;$('fHow').value=s.how;
+ $('saveSub').textContent='Save changes';$('formTitle').textContent='Edit '+s.name;$('cancelEdit').classList.remove('hidden');$('subForm').scrollIntoView({behavior:'smooth',block:'center'});}
+$('saveSub').addEventListener('click',()=>{const f=readForm();if(!f)return;
+ if(f.status==='cancelled')f.cancelledOn=iso(today());
+ if(editing){const cur=state.subs.find(x=>x.id===editing);if(cur.status==='cancelled'&&f.status==='cancelled')f.cancelledOn=cur.cancelledOn||f.cancelledOn;Object.assign(cur,f);toast('Saved');}
+ else{if(state.examples){state.subs=[];state.examples=false;}state.subs.push({id:state.nextId++,...f});toast('Added '+f.name);}
+ state.examples=false;save();clearForm();render();});
+$('cancelEdit').addEventListener('click',clearForm);
+$('clearExamples').addEventListener('click',()=>{state={subs:[],examples:false,nextId:1};save();render();toast('Examples cleared');});
+$('printBtn').addEventListener('click',()=>window.print());
+function download(name,text,type){const a=el('a',{href:URL.createObjectURL(new Blob([text],{type})),download:name});document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},500);}
+function ics(s){const when=parse(s.cancelBy||s.date);const d=iso(when).replace(/-/g,'');const n=new Date(when);n.setDate(n.getDate()+1);const d2=iso(n).replace(/-/g,'');
+ const esc=t=>String(t).replace(/[\\;,]/g,m=>'\\'+m).replace(/\n/g,'\\n');
+ const body=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Subscription Tracker//EN','BEGIN:VEVENT','UID:'+Date.now()+'-'+s.id+'@subscription-tracker','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').split('.')[0]+'Z','DTSTART;VALUE=DATE:'+d,'DTEND;VALUE=DATE:'+d2,'SUMMARY:'+esc('Cancel '+s.name),'DESCRIPTION:'+esc(`Next charge ${money(s.price)} on ${pretty(s.date)}. ${s.how||''}`),'BEGIN:VALARM','TRIGGER:PT9H','ACTION:DISPLAY','DESCRIPTION:'+esc('Cancel '+s.name+' today'),'END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+ download('cancel-'+s.name.replace(/[^a-z0-9]+/gi,'-').toLowerCase()+'.ics',body,'text/calendar');}
+$('exportBtn').addEventListener('click',()=>{download('subscription-tracker-backup-'+iso(today())+'.json',JSON.stringify({subs:state,vault:localStorage.getItem(VKEY)},null,1),'application/json');toast('Backup downloaded');});
+$('importBtn').addEventListener('click',()=>$('importFile').click());
+$('importFile').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const rd=new FileReader();rd.onload=()=>{try{const j=JSON.parse(rd.result);if(!j.subs||!Array.isArray(j.subs.subs))throw 0;
+  const ok=j.subs.subs.filter(x=>x&&typeof x.name==='string'&&typeof x.date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x.date)&&isFinite(x.price)).map(x=>({...x,price:+x.price,cycle:[1,12,3,0.25].includes(+x.cycle)?+x.cycle:1,status:['keep','cancel','cancelled'].includes(x.status)?x.status:'keep',cancelBy:typeof x.cancelBy==='string'?x.cancelBy:'',how:typeof x.how==='string'?x.how:'',pay:typeof x.pay==='string'?x.pay:'',cat:typeof x.cat==='string'?x.cat:'Other'}));
+  if(!confirm('Replace what is here with the backup?'))return;state={subs:ok,examples:false,nextId:Math.max(0,...ok.map(x=>+x.id||0))+1};ok.forEach((x,i)=>{if(!x.id)x.id=state.nextId++;});save();if(j.vault){lock();localStorage.setItem(VKEY,j.vault);}render();vaultView();toast('Backup restored');}catch(err){toast('That file is not a tracker backup');}};rd.readAsText(f);e.target.value='';});
+
+/* ---------- tabs ---------- */
+function tab(which){const subs=which==='subs';$('subs').classList.toggle('hidden',!subs);$('vault').classList.toggle('hidden',subs);
+ $('tab-subs').setAttribute('aria-selected',subs);$('tab-vault').setAttribute('aria-selected',!subs);$('tab-subs').tabIndex=subs?0:-1;$('tab-vault').tabIndex=subs?-1:0;$('tab-subs').classList.toggle('ghost',!subs);$('tab-vault').classList.toggle('ghost',subs);if(!subs)vaultView();}
+$('tab-subs').addEventListener('click',()=>tab('subs'));$('tab-vault').addEventListener('click',()=>tab('vault'));
+for(const id of ['tab-subs','tab-vault'])$(id).addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const next=id==='tab-subs'?'vault':'subs';tab(next);$('tab-'+next).focus();}});
+
+/* ---------- vault: AES-GCM with a PBKDF2 key, stored only in this browser ---------- */
+const enc=new TextEncoder(),dec=new TextDecoder();
+const b64=u=>btoa(String.fromCharCode(...new Uint8Array(u)));
+const unb64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+let vkey=null,vsalt=null,vitems=[],vedit=null,idle=null;
+const ITER=600000;let viters=ITER;
+async function derive(pass,salt,iters=ITER){const base=await crypto.subtle.importKey('raw',enc.encode(pass),'PBKDF2',false,['deriveKey']);
+ return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:iters,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);}
+async function seal(){const iv=crypto.getRandomValues(new Uint8Array(12));const ct=await crypto.subtle.encrypt({name:'AES-GCM',iv},vkey,enc.encode(JSON.stringify(vitems)));
+ localStorage.setItem(VKEY,JSON.stringify({v:2,it:viters,salt:b64(vsalt),iv:b64(iv),ct:b64(ct)}));}
+function vaultView(){const has=!!localStorage.getItem(VKEY);$('vaultSetup').classList.toggle('hidden',has||!!vkey);$('vaultLocked').classList.toggle('hidden',!has||!!vkey);$('vaultOpen').classList.toggle('hidden',!vkey);if(vkey)vrender();}
+function lock(){vkey=null;vitems=[];vclear();$('vSearch').value='';$('vList').replaceChildren();$('unlockPass').value='';vaultView();}
+function bump(){clearTimeout(idle);if(vkey)idle=setTimeout(()=>{lock();toast('Locked after 5 minutes');},300000);}
+document.addEventListener('click',bump);document.addEventListener('keydown',bump);
+$('createVault').addEventListener('click',async()=>{const a=$('newPass').value,b=$('newPass2').value;
+ if(a.length<8){toast('Use at least 8 characters');return;}if(a!==b){toast('The two passphrases do not match');return;}
+ if(!window.crypto||!crypto.subtle){toast('This browser cannot lock notes. Try Chrome, Safari, Edge or Firefox.');return;}
+ vsalt=crypto.getRandomValues(new Uint8Array(16));viters=ITER;vkey=await derive(a,vsalt);vitems=[];await seal();$('newPass').value=$('newPass2').value='';vaultView();bump();toast('Your locked notes are ready');});
+async function unlock(){try{const raw=JSON.parse(localStorage.getItem(VKEY));vsalt=unb64(raw.salt);viters=raw.it||310000;const k=await derive($('unlockPass').value,vsalt,viters);
+ const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:unb64(raw.iv)},k,unb64(raw.ct));vitems=JSON.parse(dec.decode(pt));if(!Array.isArray(vitems))throw 0;vitems.forEach(v=>{if(!v.id)v.id=crypto.getRandomValues(new Uint32Array(2)).join('-');});vkey=k;$('unlockErr').classList.add('hidden');$('unlockPass').value='';vaultView();bump();}
+ catch(e){$('unlockErr').classList.remove('hidden');}}
+$('unlockBtn').addEventListener('click',unlock);$('unlockPass').addEventListener('keydown',e=>{if(e.key==='Enter')unlock();});
+$('lockBtn').addEventListener('click',lock);
+$('resetVault').addEventListener('click',()=>{if(confirm('Erase all password notes on this device? This cannot be undone.')&&confirm('Are you sure? Your notes will be gone for good.')){localStorage.removeItem(VKEY);lock();}});
+function genPass(){const sets='ABCDEFGHJKLMNPQRSTUVWXYZ'+'abcdefghijkmnopqrstuvwxyz'+'23456789'+'!@#$%&*?';const r=crypto.getRandomValues(new Uint32Array(18));return Array.from(r,x=>sets[x%sets.length]).join('');}
+$('genBtn').addEventListener('click',()=>{$('vPass').value=genPass();$('vPass').type='text';$('showNew').textContent='Hide';});
+$('showNew').addEventListener('click',()=>{const t=$('vPass').type==='password';$('vPass').type=t?'text':'password';$('showNew').textContent=t?'Hide':'Show';});
+function vclear(){$('vForm').reset();vedit=null;$('vSave').textContent='Save login';$('vFormTitle').textContent='Add a login';$('vCancel').classList.add('hidden');$('vPass').type='password';$('showNew').textContent='Show';}
+$('vCancel').addEventListener('click',vclear);
+$('vSave').addEventListener('click',async()=>{const site=$('vSite').value.trim();if(!site){toast('Add the site or app name');return;}
+ const item={site,user:$('vUser').value.trim(),pass:$('vPass').value,note:$('vNote').value.trim(),updated:iso(today())};
+ const at=vedit!==null?vitems.findIndex(x=>x.id===vedit):-1;item.id=at>=0?vitems[at].id:crypto.getRandomValues(new Uint32Array(2)).join('-');if(at>=0)vitems[at]=item;else vitems.push(item);await seal();vclear();vrender();toast('Saved and locked in');});
+async function copy(t,secret){try{await navigator.clipboard.writeText(t);toast(secret?'Copied. Clipboard clears in 30 seconds':'Copied');if(secret){clearTimeout(copy.t);copy.t=setTimeout(()=>{navigator.clipboard.writeText('').catch(()=>{});},30000);}}catch(e){toast('Copy did not work in this browser');}}
+function vrender(){const q=$('vSearch').value.trim().toLowerCase();const box=$('vList');box.replaceChildren();
+ const list=vitems.map((v,i)=>({v,i})).filter(({v})=>!q||(v.site+' '+v.user+' '+v.note).toLowerCase().includes(q)).sort((a,b)=>a.v.site.localeCompare(b.v.site));
+ if(!vitems.length){box.append(el('p',{class:'empty'},'No logins yet. Add your first one above.'));return;}
+ if(!list.length){box.append(el('p',{class:'empty'},'Nothing matches that search.'));return;}
+ for(const {v,i} of list){const pw=el('span',{class:'mono'},'••••••••••');let shown=false;
+  box.append(el('div',{class:'vitem'},
+   el('div',{class:'vhead'},el('h3',{style:'margin:0'},v.site),el('div',null,el('button',{class:'link',onclick:()=>{vedit=v.id;$('vSite').value=v.site;$('vUser').value=v.user;$('vPass').value=v.pass;$('vNote').value=v.note;$('vSave').textContent='Save changes';$('vFormTitle').textContent='Edit '+v.site;$('vCancel').classList.remove('hidden');$('vForm').scrollIntoView({behavior:'smooth',block:'center'});}},'Edit'),el('button',{class:'link',onclick:async()=>{if(confirm('Delete '+v.site+'?')){const at=vitems.findIndex(x=>x.id===v.id);if(at>=0)vitems.splice(at,1);if(vedit===v.id)vclear();await seal();vrender();}}},'Delete'))),
+   v.user?el('div',{class:'vrow'},el('span',{class:'k'},'Username'),el('span',{class:'mono'},v.user),el('button',{class:'ghost small',onclick:()=>copy(v.user)},'Copy')):null,
+   v.pass?el('div',{class:'vrow'},el('span',{class:'k'},'Password'),pw,el('div',{style:'display:flex;gap:6px'},el('button',{class:'ghost small',onclick:e=>{shown=!shown;pw.textContent=shown?v.pass:'••••••••••';e.target.textContent=shown?'Hide':'Show';}},'Show'),el('button',{class:'ghost small',onclick:()=>copy(v.pass,true)},'Copy'))):null,
+   v.note?el('div',{class:'vrow'},el('span',{class:'k'},'Notes'),el('span',{style:'white-space:pre-wrap'},v.note),el('span')):null,
+   el('div',{class:'note',style:'margin-top:8px'},'Updated '+pretty(v.updated))));}}
+$('vSearch').addEventListener('input',vrender);
+
+$('fDate').value=iso(today());
+render();
+})();
+</script>
+</body>
+</html>
